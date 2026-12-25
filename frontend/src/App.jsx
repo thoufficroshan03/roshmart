@@ -2,9 +2,10 @@ import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react
 import axios from 'axios';
 import {
   ShoppingCart, Store, Utensils, Package, User, Search,
-  Heart, CheckCircle2, Truck, Clock, MapPin, ShieldCheck, Sparkles,
+  Heart, CheckCircle2, Truck, Clock, MapPin, ShieldCheck,
   XCircle, Star, Banknote, ChevronRight, RotateCcw,
 } from 'lucide-react';
+import RoshMartLogo from './components/RoshMartLogo';
 import FlipkartProductsView from './components/FlipkartProductsView';
 import ProductDetailPage from './components/ProductDetailPage';
 import SwiggyRestaurantsView from './components/SwiggyRestaurantsView';
@@ -803,7 +804,7 @@ export default function App() {
       <nav className={`navbar ${tab === 'restaurants' ? 'theme-food' : ''}`}>
         <div className="navbar-inner">
           <button type="button" className="brand" onClick={() => navigate('products')}>
-            <span className="brand-mark"><Sparkles size={16} /></span>
+            <RoshMartLogo size={34} className="brand-logo-svg" />
             <span>Rosh<em>Mart</em></span>
           </button>
 

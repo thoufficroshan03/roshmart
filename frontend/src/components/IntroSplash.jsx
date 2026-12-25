@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
-import { Sparkles, ShoppingBag, Utensils, Zap, Heart } from 'lucide-react';
+import { ShoppingBag, Utensils, Zap, Heart } from 'lucide-react';
+import RoshMartLogo from './RoshMartLogo';
 
 const BRAND_LETTERS = [
   { ch: 'R', cls: 'c1', d: '60ms' },
@@ -84,7 +85,7 @@ export default function IntroSplash({ onDone, autoExit = true }) {
       {/* Center Kinetic Logo */}
       <div className="iv2-core">
         <div className="iv2-logo-badge">
-          <Sparkles size={36} />
+          <RoshMartLogo size={88} className="iv2-logo-svg" />
         </div>
 
         <h1 className="iv2-wordmark" aria-label="RoshMart">

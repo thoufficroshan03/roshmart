@@ -1,4 +1,5 @@
-import { ShieldCheck, Truck, RotateCcw, Banknote, Sparkles } from 'lucide-react';
+import { ShieldCheck, Truck, RotateCcw, Banknote } from 'lucide-react';
+import RoshMartLogo from './RoshMartLogo';
 
 const CURRENT_YEAR = new Date().getFullYear();
 
@@ -70,7 +71,7 @@ export default function Footer({ onNavigate }) {
 
       <div className="footer-bottom">
         <div className="footer-brand">
-          <Sparkles size={16} />
+          <RoshMartLogo size={24} />
           <span><strong>RoshMart</strong> — Shop Smart. Eat Happy.</span>
         </div>
         <div className="footer-meta">
