@@ -2247,6 +2247,7 @@ textarea {
   gap: 0.5rem;
   font-weight: 800;
   font-size: 0.92rem;
+  pointer-events: none;
 }
 
 /* ==================== MODALS & CART DRAWER ==================== */
@@ -3092,7 +3093,7 @@ textarea {
 .toast.show {
   opacity: 1;
   visibility: visible;
-  pointer-events: auto;
+  pointer-events: none;
   transform: translate(-50%, 0);
 }
 
@@ -5580,7 +5581,6 @@ textarea {
 
 /* ==================== GLOBAL SMOOTHNESS & ENHANCED INTRO ==================== */
 .navbar,
-.sw-floating-cart,
 .intro-splash,
 .thankyou-fullscreen {
   transform: translateZ(0);
