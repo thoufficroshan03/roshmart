@@ -1,4 +1,4 @@
-export const BASE_URL = (import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000').replace(/\/+$/, '');
+export const BASE_URL = (import.meta.env.VITE_API_URL || 'https://roshmart.onrender.com').replace(/\/+$/, '');
 export const API_URL = `${BASE_URL}/api`;
 export const MAX_ITEM_QTY = 50;
 export const FREE_DELIVERY_THRESHOLD = 499;
