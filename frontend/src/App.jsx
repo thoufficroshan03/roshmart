@@ -581,8 +581,17 @@ export default function App() {
     const id = setTimeout(() => {
       setCart((prev) => prev.filter((i) => i.key !== key));
       setLeaving((l) => l.filter((k) => k !== key));
+      showMsg('Item removed from cart.');
     }, 180);
     removeTimers.current.push(id);
+  };
+
+  const clearCart = () => {
+    removeTimers.current.forEach(clearTimeout);
+    removeTimers.current = [];
+    setLeaving([]);
+    setCart([]);
+    showMsg('All items cleared from cart.');
   };
 
   const toggleWishlist = (productId) => {
@@ -1286,6 +1295,7 @@ export default function App() {
         leaving={leaving}
         onUpdateQty={updateQty}
         onRemoveItem={removeItem}
+        onClearCart={clearCart}
         address={address}
         onAddressChange={setAddress}
         savedAddresses={savedAddresses}

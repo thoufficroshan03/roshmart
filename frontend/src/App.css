@@ -2498,6 +2498,70 @@ textarea {
   border-radius: 999px;
 }
 
+.cd-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.cd-clear-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  height: 32px;
+  padding: 0 0.65rem;
+  border-radius: 999px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.cd-clear-btn:hover {
+  background: #fee2e2;
+}
+
+.cd-clear-btn:active {
+  transform: scale(0.96);
+}
+
+.cd-clear-confirm {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 0.2rem 0.45rem;
+  border-radius: 999px;
+}
+
+.cd-clear-yes,
+.cd-clear-no {
+  border: none;
+  border-radius: 999px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cd-clear-yes {
+  background: #dc2626;
+  color: white;
+}
+
+.cd-clear-no {
+  background: white;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
 .cd-close {
   border: none;
   background: #f1f5f9;
@@ -2586,8 +2650,10 @@ textarea {
 
 .cd-item-actions {
   display: flex;
-  align-items: center;
-  gap: 0.45rem;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+  flex-shrink: 0;
 }
 
 .cd-stepper {
@@ -2615,15 +2681,33 @@ textarea {
 }
 
 .cd-remove-btn {
-  border: none;
+  border: 1px solid #fecaca;
   background: #fef2f2;
   color: #dc2626;
-  width: 28px;
-  height: 28px;
+  height: 26px;
+  padding: 0 0.52rem;
   border-radius: 7px;
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.26rem;
+  font-size: 0.72rem;
+  font-weight: 700;
   cursor: pointer;
+  transition: background-color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.cd-remove-btn:hover:not(:disabled) {
+  background: #fee2e2;
+}
+
+.cd-remove-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.cd-remove-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
 
 .cd-bill {
@@ -3488,6 +3572,20 @@ textarea {
 :root[data-theme='dark'] .addr-card,
 :root[data-theme='dark'] .account-row,
 :root[data-theme='dark'] .pref-option:not(.active),
+:root[data-theme='dark'] .cd-remove-btn,
+:root[data-theme='dark'] .cd-clear-btn,
+:root[data-theme='dark'] .cd-clear-confirm {
+  background: rgba(220, 38, 38, 0.16);
+  border-color: rgba(248, 113, 113, 0.38);
+  color: #fca5a5;
+}
+
+:root[data-theme='dark'] .cd-clear-no {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
 :root[data-theme='dark'] .cd-close {
   background: #1e293b;
   border-color: #334155;

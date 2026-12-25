@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { X, ShoppingBag, Store, Utensils, ShieldCheck, Banknote, Trash2, MapPin, AlertCircle } from 'lucide-react';
 import { inr, calcBill, FREE_DELIVERY_THRESHOLD } from '../utils/format';
 
@@ -9,6 +9,7 @@ export default function CartDrawer({
   leaving,
   onUpdateQty,
   onRemoveItem,
+  onClearCart,
   address,
   onAddressChange,
   savedAddresses = [],
@@ -18,11 +19,21 @@ export default function CartDrawer({
   onGoLogin,
   t,
 }) {
+  const [confirmClear, setConfirmClear] = useState(false);
+
+  const handleClose = () => {
+    setConfirmClear(false);
+    onClose();
+  };
+
   useEffect(() => {
     if (!open) return;
     document.body.style.overflow = 'hidden';
     const onKey = (e) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        setConfirmClear(false);
+        onClose();
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => {
@@ -58,11 +69,13 @@ export default function CartDrawer({
           <button
             type="button"
             className="cd-remove-btn"
-            aria-label={`Remove ${item.name}`}
+            aria-label={`Cancel ${item.name} from cart`}
+            title="Remove item from cart"
             disabled={isLeaving}
             onClick={() => onRemoveItem(item.key)}
           >
-            <Trash2 size={15} />
+            <Trash2 size={13} />
+            <span>Remove</span>
           </button>
         </div>
       </div>
@@ -70,7 +83,7 @@ export default function CartDrawer({
   };
 
   return (
-    <div className="modal-backdrop drawer-mode" onClick={onClose}>
+    <div className="modal-backdrop drawer-mode" onClick={handleClose}>
       <aside className="cart-drawer" onClick={(e) => e.stopPropagation()} aria-label="Shopping Cart Drawer">
         <div className="cd-header">
           <div className="cd-title">
@@ -78,9 +91,45 @@ export default function CartDrawer({
             <h2>{t.cart}</h2>
             {totalCount > 0 && <span className="cd-count">{totalCount}</span>}
           </div>
-          <button type="button" className="cd-close" onClick={onClose} aria-label="Close cart">
-            <X size={20} />
-          </button>
+          <div className="cd-header-actions">
+            {cart.length > 0 && onClearCart && (
+              confirmClear ? (
+                <div className="cd-clear-confirm">
+                  <span>Clear all?</span>
+                  <button
+                    type="button"
+                    className="cd-clear-yes"
+                    onClick={() => {
+                      setConfirmClear(false);
+                      onClearCart();
+                    }}
+                  >
+                    Yes
+                  </button>
+                  <button
+                    type="button"
+                    className="cd-clear-no"
+                    onClick={() => setConfirmClear(false)}
+                  >
+                    No
+                  </button>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  className="cd-clear-btn"
+                  onClick={() => setConfirmClear(true)}
+                  aria-label="Clear all items from cart"
+                >
+                  <Trash2 size={13} />
+                  <span>Clear</span>
+                </button>
+              )
+            )}
+            <button type="button" className="cd-close" onClick={handleClose} aria-label="Close cart">
+              <X size={20} />
+            </button>
+          </div>
         </div>
 
         <div className="cd-body">
@@ -89,7 +138,7 @@ export default function CartDrawer({
               <ShoppingBag size={48} />
               <h3>Your cart is empty</h3>
               <p>Add products or delicious dishes to start your order.</p>
-              <button type="button" className="btn" onClick={onClose}>{t.continueShopping}</button>
+              <button type="button" className="btn" onClick={handleClose}>{t.continueShopping}</button>
             </div>
           ) : (
             <>
@@ -203,7 +252,7 @@ export default function CartDrawer({
               onChange={(e) => onAddressChange(e.target.value)}
             />
             {!isLoggedIn ? (
-              <button type="button" className="btn" style={{ width: '100%' }} onClick={() => { onClose(); onGoLogin(); }}>
+              <button type="button" className="btn" style={{ width: '100%' }} onClick={() => { handleClose(); onGoLogin(); }}>
                 Login to Place Order ({inr(total)})
               </button>
             ) : (
