@@ -1,0 +1,2855 @@
+[
+{
+  "model": "store.product",
+  "pk": 1,
+  "fields": {
+    "name": "Vivo v30e",
+    "brand": "Vivo",
+    "category": "Mobiles",
+    "description": "Ultra-slim 5G smartphone with 50MP Sony IMX882 Aura Light portrait camera, 120Hz 3D curved AMOLED display, and massive 5500mAh battery.",
+    "highlights": "8 GB RAM | 128 GB ROM\n17.22 cm (6.78 inch) 120Hz Curved AMOLED\n50MP + 8MP Rear | 50MP Eye AF Front Camera\n5500 mAh Battery with 44W FlashCharge\nSnapdragon 6 Gen 1 5G Processor",
+    "specifications": "Brand: Vivo\nCategory: Mobiles\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "35000.00",
+    "original_price": "39999.00",
+    "rating": "4.5",
+    "reviews_count": 2840,
+    "image": "products/Vivo-v30e-8GB-RAM-128GB-Storage-Velvet-Red.jpg",
+    "image_url": "",
+    "stock": 9,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 2,
+  "fields": {
+    "name": "iPhone 15 (128 GB, Midnight)",
+    "brand": "Apple",
+    "category": "Mobiles",
+    "description": "Dynamic Island, 48MP Main camera with 2x Telephoto, durable color-infused glass design, and lightning-fast A16 Bionic chip with USB-C.",
+    "highlights": "128 GB ROM | Super Retina XDR Display\n15.49 cm (6.1 inch) OLED Display\n48MP + 12MP Rear | 12MP TrueDepth Front\nA16 Bionic Chip, 6 Core Processor\nUSB-C Charging & MagSafe Ready",
+    "specifications": "Brand: Apple\nCategory: Mobiles\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "64999.00",
+    "original_price": "79900.00",
+    "rating": "4.7",
+    "reviews_count": 18420,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=800&q=80",
+    "stock": 8,
+    "delivery_text": "Free express delivery Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 3,
+  "fields": {
+    "name": "Samsung Galaxy S24 5G",
+    "brand": "Samsung",
+    "category": "Mobiles",
+    "description": "Compact AI flagship featuring Circle to Search, Live Translate, 120Hz Dynamic AMOLED 2X display, and pro-grade triple camera array.",
+    "highlights": "8 GB RAM | 256 GB ROM\n6.2 inch FHD+ Dynamic AMOLED 2X (120Hz)\n50MP + 12MP + 10MP Triple Rear Camera\nGalaxy AI Features Built-in\n4000 mAh Battery with Wireless Charging",
+    "specifications": "Brand: Samsung\nCategory: Mobiles\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "59999.00",
+    "original_price": "74999.00",
+    "rating": "4.6",
+    "reviews_count": 9150,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Smartphone_Samsung_Galaxy_J3_2016.jpg/960px-Smartphone_Samsung_Galaxy_J3_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 6,
+    "delivery_text": "Free delivery in 2 days",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 4,
+  "fields": {
+    "name": "OnePlus Nord CE 4 (8 GB, 128 GB)",
+    "brand": "OnePlus",
+    "category": "Mobiles",
+    "description": "Flagship-level 100W SUPERVOOC fast charging, Snapdragon 7 Gen 3 performance, and Sony LYT-600 camera with OIS in a sleek matte finish.",
+    "highlights": "8 GB RAM | 128 GB Expandable ROM\n6.7 inch 120Hz Fluid AMOLED Display\n50MP Sony OIS Camera | 4K Video\n5500 mAh Battery | 100W SUPERVOOC\nOxygenOS 14 with Smoothness Guarantee",
+    "specifications": "Brand: OnePlus\nCategory: Mobiles\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "24999.00",
+    "original_price": "27999.00",
+    "rating": "4.4",
+    "reviews_count": 6310,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/OnePlus_7_Pro.jpg/960px-OnePlus_7_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 15,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 5,
+  "fields": {
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "brand": "Sony",
+    "category": "Electronics",
+    "description": "Industry-leading noise cancellation powered by dual processors and 8 microphones. Crystal-clear calls and up to 30 hours of battery life.",
+    "highlights": "Industry-leading Active Noise Cancellation\nUp to 30 Hours Battery | 3-Min Quick Charge\nMultipoint Bluetooth 5.2 Connectivity\nUltra-comfortable Soft Fit Leather Earcups\nSpeak-to-Chat & Adaptive Sound Control",
+    "specifications": "Brand: Sony\nCategory: Electronics\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "26990.00",
+    "original_price": "34990.00",
+    "rating": "4.8",
+    "reviews_count": 4560,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Earfun_wireless_black_headphones%2C_September_2024_24.jpg/960px-Earfun_wireless_black_headphones%2C_September_2024_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 7,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 6,
+  "fields": {
+    "name": "MacBook Air M3 (13.6\", 256 GB)",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "Supercharged by the M3 chip in a remarkably thin fanless aluminum design. Liquid Retina display and up to 18 hours of all-day battery life.",
+    "highlights": "Apple M3 8-Core CPU | 8-Core GPU\n8 GB Unified Memory | 256 GB SSD\n13.6 inch Liquid Retina Display\nUp to 18 Hours Battery Life\n1080p FaceTime HD Camera & MagSafe 3",
+    "specifications": "Brand: Apple\nCategory: Electronics\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "104900.00",
+    "original_price": "114900.00",
+    "rating": "4.9",
+    "reviews_count": 3120,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_2021_14-inch_Silver_MacBook_Pro.jpg/960px-A_2021_14-inch_Silver_MacBook_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 4,
+    "delivery_text": "Free insured delivery Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "name": "Noise ColorFit Pro 5 Smartwatch",
+    "brand": "Noise",
+    "category": "Electronics",
+    "description": "Vibrant 1.85\" AMOLED display with Bluetooth calling, functional rotating crown, 100+ sports modes, and comprehensive health tracking.",
+    "highlights": "1.85\" AMOLED Always-On Display\nSingle-chip Bluetooth Calling\nFunctional Rotating Crown Control\nSpO2, Heart Rate & Sleep Tracking\nIP68 Water & Dust Resistance",
+    "specifications": "Brand: Noise\nCategory: Electronics\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "3499.00",
+    "original_price": "7999.00",
+    "rating": "4.3",
+    "reviews_count": 11200,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Fossil_Wrist_PDA_on_wrist.JPG/960px-Fossil_Wrist_PDA_on_wrist.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 22,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Hot Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 8,
+  "fields": {
+    "name": "boAt Airdopes 161 ANC Earbuds",
+    "brand": "boAt",
+    "category": "Electronics",
+    "description": "True wireless earbuds with 32dB Active Noise Cancellation, 50 hours total playback, ASAP fast charge, and low-latency BEAST mode for gaming.",
+    "highlights": "32dB Active Noise Cancellation\n50 Hours Total Playback Time\nENx Quad-Mic Clear Voice Calls\nASAP Charge: 10 min = 150 min\nIPX5 Splash & Sweat Resistant",
+    "specifications": "Brand: boAt\nCategory: Electronics\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "1299.00",
+    "original_price": "4490.00",
+    "rating": "4.2",
+    "reviews_count": 28900,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Earbuds_with_UKCA_marking.jpg/960px-Earbuds_with_UKCA_marking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 35,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "name": "Nike Air Zoom Pegasus 41",
+    "brand": "Nike",
+    "category": "Fashion",
+    "description": "Responsive everyday running shoes featuring ReactX foam midsole, dual Air Zoom units, and breathable engineered mesh upper.",
+    "highlights": "ReactX Foam + Dual Air Zoom Units\nBreathable Engineered Mesh Upper\nHigh-abrasion Waffle Rubber Outsole\nPlush Collar, Tongue & Sockliner\nIdeal for Daily Road Running",
+    "specifications": "Brand: Nike\nCategory: Fashion\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "8495.00",
+    "original_price": "11895.00",
+    "rating": "4.6",
+    "reviews_count": 2140,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nike_Terminator.jpg/960px-Nike_Terminator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 12,
+    "delivery_text": "Free delivery in 2 days",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 10,
+  "fields": {
+    "name": "Levi's Slim Fit Denim Jacket",
+    "brand": "Levi's",
+    "category": "Fashion",
+    "description": "Iconic trucker-style washed indigo denim jacket crafted with soft stretch cotton twill for effortless all-season layering.",
+    "highlights": "98% Cotton, 2% Elastane Comfort Stretch\nClassic Button-Front Trucker Fit\nDual Chest Flap & Side Welt Pockets\nFade-resistant Washed Indigo Finish\nMachine Washable Durability",
+    "specifications": "Brand: Levi's\nCategory: Fashion\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "2799.00",
+    "original_price": "4999.00",
+    "rating": "4.3",
+    "reviews_count": 1890,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Jean_jacket.jpg/960px-Jean_jacket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 18,
+    "delivery_text": "Free delivery in 3 days",
+    "is_assured": true,
+    "badge": "New Arrival"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 11,
+  "fields": {
+    "name": "Allen Solly Cotton Formal Shirt",
+    "brand": "Allen Solly",
+    "category": "Fashion",
+    "description": "Crisp breathable 100% pure cotton slim-fit shirt with wrinkle-resistant finish, ideal for office wear and smart-casual evenings.",
+    "highlights": "100% Breathable Pure Cotton\nSlim Fit with Spread Collar\nWrinkle-Resistant Easy-Care Fabric\nReinforced Cuffs & Premium Stitching\n7-Day Easy Size Exchange",
+    "specifications": "Brand: Allen Solly\nCategory: Fashion\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "1349.00",
+    "original_price": "2299.00",
+    "rating": "4.4",
+    "reviews_count": 4210,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dress_shirt_MET_2011.47_label.jpg/960px-Dress_shirt_MET_2011.47_label.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 25,
+    "delivery_text": "Free delivery in 2 days",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 12,
+  "fields": {
+    "name": "Philips Digital Air Fryer (4.1L)",
+    "brand": "Philips",
+    "category": "Appliances",
+    "description": "Cook crispy snacks and meals with up to 90% less fat using Rapid Air technology. Dishwasher-safe basket and intuitive temperature dial.",
+    "highlights": "4.1L Capacity — Great for Families\nRapid Air Technology (90% Less Fat)\nFry, Bake, Grill, Roast & Reheat\nDishwasher-Safe Non-Stick Basket\n2 Years Official Philips Warranty",
+    "specifications": "Brand: Philips\nCategory: Appliances\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "5999.00",
+    "original_price": "9995.00",
+    "rating": "4.6",
+    "reviews_count": 14320,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Untraditional_air_fryer_beignets_in_toaster_oven.jpg/960px-Untraditional_air_fryer_beignets_in_toaster_oven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 9,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 13,
+  "fields": {
+    "name": "IFB 7 kg Front Load Washing Machine",
+    "brand": "IFB",
+    "category": "Appliances",
+    "description": "5-star energy-rated front load washer with Aqua Energie water softener, Steam Wash hygiene care, and silent inverter motor.",
+    "highlights": "7 kg Capacity | 1200 RPM Spin\n5 Star Energy Efficiency Rating\nIn-Built Heater & Steam Refresh\nAqua Energie Hard Water Protection\nFree Installation & 4-Yr Warranty",
+    "specifications": "Brand: IFB\nCategory: Appliances\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "28990.00",
+    "original_price": "37990.00",
+    "rating": "4.4",
+    "reviews_count": 3780,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Front_Load_Washing_Machine.jpg/960px-Front_Load_Washing_Machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 3,
+    "delivery_text": "Scheduled delivery in 3 days",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 14,
+  "fields": {
+    "name": "Prestige Iris 750W Mixer Grinder",
+    "brand": "Prestige",
+    "category": "Home & Kitchen",
+    "description": "Powerful 750W copper-wound motor with 3 stainless steel jars plus a dedicated juicer jar for smooth chutneys, masalas, and shakes.",
+    "highlights": "750W Heavy-Duty Motor\n4 Jars incl. Transparent Juicer Jar\nRazor-Sharp Stainless Steel Blades\nOverload Protection Safety Switch\n2 Years Warranty on Motor",
+    "specifications": "Brand: Prestige\nCategory: Home & Kitchen\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "3199.00",
+    "original_price": "6295.00",
+    "rating": "4.3",
+    "reviews_count": 19540,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kitchen-mixer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "stock": 16,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Hot Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 15,
+  "fields": {
+    "name": "Milton Thermosteel Vacuum Flask (1L)",
+    "brand": "Milton",
+    "category": "Home & Kitchen",
+    "description": "Double-walled insulated 304 stainless steel flask keeps drinks piping hot or ice cold for up to 24 hours with a leak-proof flip lid.",
+    "highlights": "1 Litre Double-Wall Copper Coated\n24 Hours Hot & Cold Retention\nFood-Grade 304 Stainless Steel\nRust-Proof & Leak-Proof Carry Cap\nIdeal for Office, Gym & Travel",
+    "specifications": "Brand: Milton\nCategory: Home & Kitchen\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "899.00",
+    "original_price": "1299.00",
+    "rating": "4.5",
+    "reviews_count": 32100,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Stainless_Steel_Water_Bottle.jpg/960px-Stainless_Steel_Water_Bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 40,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 16,
+  "fields": {
+    "name": "Minimalist 10% Niacinamide Face Serum",
+    "brand": "Minimalist",
+    "category": "Beauty",
+    "description": "Dermatologist-tested daily serum with Vitamin B3 and Zinc that reduces blemishes, balances oil, and refines skin texture visibly.",
+    "highlights": "10% Pure Niacinamide + 1% Zinc\nFragrance-Free & Non-Comedogenic\nControls Excess Sebum & Breakouts\nSuitable for All Skin Types (30 ml)\nClinically Tested Active Formula",
+    "specifications": "Brand: Minimalist\nCategory: Beauty\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "569.00",
+    "original_price": "599.00",
+    "rating": "4.5",
+    "reviews_count": 21600,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuaishou_office_at_CMID_%2820231115080409%29.jpg/960px-Kuaishou_office_at_CMID_%2820231115080409%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 28,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 17,
+  "fields": {
+    "name": "Nivea Soft Light Moisturizer (300ml)",
+    "brand": "Nivea",
+    "category": "Beauty",
+    "description": "Fast-absorbing refreshing cream enriched with Vitamin E and Jojoba Oil for soft, hydrated skin without any sticky residue.",
+    "highlights": "Enriched with Vitamin E & Jojoba Oil\nQuick-Absorbing Non-Greasy Formula\nAll-Season Face, Body & Hands Care\nDermatologically Approved\nValue Pack 300 ml Tub",
+    "specifications": "Brand: Nivea\nCategory: Beauty\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "299.00",
+    "original_price": "450.00",
+    "rating": "4.6",
+    "reviews_count": 42300,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sonnencremespender_Nivea_G%C3%A4rten_der_Welt_Berlin-Marzahn.jpg/960px-Sonnencremespender_Nivea_G%C3%A4rten_der_Welt_Berlin-Marzahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 50,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": false,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 18,
+  "fields": {
+    "name": "Yonex ZR 100 Badminton Racket Pair",
+    "brand": "Yonex",
+    "category": "Sports",
+    "description": "Lightweight aluminum frame racket pair with isometric head shape and full-length zip cover—perfect for outdoor rallies and fitness play.",
+    "highlights": "Set of 2 Lightweight Aluminum Rackets\nIsometric Head for Larger Sweet Spot\nPre-Strung High-Tension Frame\nIncludes 2 Full Protective Covers\nComfortable Cushioned G4 Grip",
+    "specifications": "Brand: Yonex\nCategory: Sports\nPayment: Cash on Delivery Only\nWarranty: 1 Year Manufacturer Warranty",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "1099.00",
+    "original_price": "1890.00",
+    "rating": "4.3",
+    "reviews_count": 8920,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 20,
+    "delivery_text": "Free delivery in 2 days",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 19,
+  "fields": {
+    "name": "Google Pixel 8a (128 GB)",
+    "brand": "Google",
+    "category": "Mobiles",
+    "description": "Tensor G3 AI smartphone with 64MP Magic Editor camera, 7 years of updates & IP67 rating.",
+    "highlights": "8 GB RAM | 128 GB ROM\n6.1\" 120Hz Actua OLED\n64MP OIS Dual Rear Camera\nGoogle Tensor G3 Processor\n4492 mAh Battery",
+    "specifications": "RAM: 8 GB\nStorage: 128 GB\nDisplay: 6.1 inch OLED 120Hz\nOS: Android 14\nIn The Box: Phone, USB-C Cable, Quick Switch",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "42999.00",
+    "original_price": "52999.00",
+    "rating": "4.6",
+    "reviews_count": 3840,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Pixel_%28smartphone%29_5_inch_silver_mock.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "stock": 11,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 20,
+  "fields": {
+    "name": "Xiaomi Redmi Note 13 Pro 5G",
+    "brand": "Xiaomi",
+    "category": "Mobiles",
+    "description": "200MP OIS camera powerhouse with 1.5K 120Hz AMOLED display and 67W turbo charging.",
+    "highlights": "8 GB RAM | 256 GB ROM\n6.67\" 1.5K AMOLED 120Hz\n200MP OIS Triple Camera\nSnapdragon 7s Gen 2\n5100 mAh | 67W Charger",
+    "specifications": "RAM: 8 GB\nStorage: 256 GB\nCamera: 200MP + 8MP + 2MP\nCharging: 67W Turbo\nWeight: 187 g",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "23999.00",
+    "original_price": "28999.00",
+    "rating": "4.4",
+    "reviews_count": 15200,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Xiaomi_Store_Portugal.jpg/960px-Xiaomi_Store_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 24,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 21,
+  "fields": {
+    "name": "Realme Narzo 70 Pro 5G",
+    "brand": "Realme",
+    "category": "Mobiles",
+    "description": "Sony IMX890 OIS flagship sensor, Horizon glass design, and Air Gestures in a slim chassis.",
+    "highlights": "8 GB RAM | 128 GB ROM\nSony IMX890 OIS Night Camera\n120Hz AMOLED Display\n67W SUPERVOOC Fast Charge",
+    "specifications": "RAM: 8 GB\nStorage: 128 GB\nProcessor: Dimensity 7050 5G\nBattery: 5000 mAh\nSIM: Dual 5G Nano",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "18999.00",
+    "original_price": "24999.00",
+    "rating": "4.3",
+    "reviews_count": 8920,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 19,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Hot Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 22,
+  "fields": {
+    "name": "Motorola Edge 50 Fusion",
+    "brand": "Motorola",
+    "category": "Mobiles",
+    "description": "Vegan leather curved 144Hz pOLED phone with IP68 underwater protection & clean Hello UI.",
+    "highlights": "8 GB RAM | 128 GB ROM\n6.7\" 144Hz pOLED Curved\nIP68 Dust & Water Protection\n68W TurboPower Charge",
+    "specifications": "RAM: 8 GB\nStorage: 128 GB\nProtection: Gorilla Glass 5\nAudio: Dolby Atmos Stereo\nRating: IP68",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "21999.00",
+    "original_price": "25999.00",
+    "rating": "4.5",
+    "reviews_count": 5140,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Motorola_Photon_4G_Kickstand.jpg/960px-Motorola_Photon_4G_Kickstand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 9,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 23,
+  "fields": {
+    "name": "iQOO Neo 9 Pro 5G",
+    "brand": "iQOO",
+    "category": "Mobiles",
+    "description": "Gaming beast powered by Snapdragon 8 Gen 2, dedicated Q1 chip, and 120W FlashCharge.",
+    "highlights": "8 GB RAM | 256 GB ROM\nSnapdragon 8 Gen 2 Flagship\n144Hz LTPO AMOLED\n120W Super FlashCharge",
+    "specifications": "Processor: Snapdragon 8 Gen 2\nDisplay: 6.78\" 1.5K LTPO\nCamera: 50MP Sony IMX920\nBattery: 5160 mAh",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "34999.00",
+    "original_price": "39999.00",
+    "rating": "4.6",
+    "reviews_count": 6230,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vivo_Mansion_%28Nanjing%29.jpg/960px-Vivo_Mansion_%28Nanjing%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 7,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 24,
+  "fields": {
+    "name": "ASUS ROG Zephyrus G14",
+    "brand": "ASUS",
+    "category": "Electronics",
+    "description": "Ultra-portable OLED creator & gaming laptop with Ryzen 9 and RTX 4060 graphics.",
+    "highlights": "14\" 3K 120Hz OLED Display\nAMD Ryzen 9 | RTX 4060 8GB\n16 GB LPDDR5X | 1 TB SSD\n1.5 kg CNC Aluminum Body",
+    "specifications": "Display: 14 inch 3K OLED\nGPU: NVIDIA RTX 4060\nRAM: 16 GB\nStorage: 1 TB NVMe SSD\nBattery: 73Wh",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "129990.00",
+    "original_price": "159990.00",
+    "rating": "4.8",
+    "reviews_count": 1280,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Asus_ROG_Laptop_Keyboard.jpg/960px-Asus_ROG_Laptop_Keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 4,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 25,
+  "fields": {
+    "name": "HP Pavilion 15 (i5 13th Gen)",
+    "brand": "HP",
+    "category": "Electronics",
+    "description": "Sleek everyday productivity laptop with crisp FHD IPS screen, backlit keyboard & fast SSD.",
+    "highlights": "Intel Core i5 13th Gen\n16 GB RAM | 512 GB SSD\n15.6\" FHD IPS Micro-Edge\nWindows 11 + MS Office",
+    "specifications": "Processor: Core i5-1335U\nRAM: 16 GB DDR4\nStorage: 512 GB PCIe SSD\nWeight: 1.74 kg\nAudio: B&O Dual Speakers",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "56990.00",
+    "original_price": "68990.00",
+    "rating": "4.4",
+    "reviews_count": 4870,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/HP_Laptop_Notebook.png/960px-HP_Laptop_Notebook.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 11,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 26,
+  "fields": {
+    "name": "Lenovo IdeaPad Slim 5",
+    "brand": "Lenovo",
+    "category": "Electronics",
+    "description": "Lightweight metal-body student & office laptop with Rapid Charge & Dolby Audio.",
+    "highlights": "AMD Ryzen 5 7530U\n16 GB RAM | 512 GB SSD\nFHD 1080p Privacy Webcam\nMilitary-Grade Durability",
+    "specifications": "Screen: 14 inch FHD IPS\nKeyboard: Backlit\nPorts: 2x USB-C, HDMI\nBattery: Up to 11 hrs",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "48990.00",
+    "original_price": "62990.00",
+    "rating": "4.3",
+    "reviews_count": 3290,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lenovo_IdeaPad_Flex14_laptop.jpg/960px-Lenovo_IdeaPad_Flex14_laptop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 14,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 27,
+  "fields": {
+    "name": "JBL Flip 6 Bluetooth Speaker",
+    "brand": "JBL",
+    "category": "Electronics",
+    "description": "Loud bold JBL Original Pro Sound with booming bass, IP67 waterproof & 12-hour playtime.",
+    "highlights": "2-Way Speaker System\nIP67 Waterproof & Dustproof\n12 Hours Playtime\nPartyBoost Multi-Speaker",
+    "specifications": "Output: 30W RMS\nBluetooth: v5.1\nCharging: USB-C 2.5 hrs\nWeight: 550 g",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "9499.00",
+    "original_price": "13999.00",
+    "rating": "4.7",
+    "reviews_count": 7820,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "stock": 18,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 28,
+  "fields": {
+    "name": "Marshall Emberton II Speaker",
+    "brand": "Marshall",
+    "category": "Electronics",
+    "description": "Iconic vintage amp styling with 360° True Stereophonic sound and 30+ hours playback.",
+    "highlights": "30+ Hours Portable Playtime\nIP67 Water & Dust Resistance\n360° Multi-Directional Audio\nIconic Classic Design",
+    "specifications": "Drivers: 2x 10W Full Range\nBluetooth: 5.1\nFast Charge: 20 min = 4 hrs\nWeight: 700 g",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "14999.00",
+    "original_price": "19999.00",
+    "rating": "4.8",
+    "reviews_count": 2110,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/TEISCO_74R_guitar_amp_%281960s%2C_black-on-red_cover%29_-_Four_small_speakers_%282006-12-14_20.54.38_by_Ian_Abbott%29.jpg/960px-TEISCO_74R_guitar_amp_%281960s%2C_black-on-red_cover%29_-_Four_small_speakers_%282006-12-14_20.54.38_by_Ian_Abbott%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 6,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 29,
+  "fields": {
+    "name": "Canon EOS R50 Mirrorless Camera",
+    "brand": "Canon",
+    "category": "Electronics",
+    "description": "Lightweight 24.2MP APS-C mirrorless vlogging camera with 4K30 uncropped video & Dual Pixel AF.",
+    "highlights": "24.2MP APS-C CMOS Sensor\n4K 30p Uncropped Video\nDual Pixel CMOS AF II\n15 fps Continuous Shooting",
+    "specifications": "Mount: Canon RF\nLens Included: 18-45mm STM\nScreen: Vari-Angle Touch LCD\nConnectivity: Wi-Fi & BT",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "66990.00",
+    "original_price": "75990.00",
+    "rating": "4.7",
+    "reviews_count": 940,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Canon_EOS_R50%2BRF-S_55-210mm_f5-7.1_IS_STM.jpg/960px-Canon_EOS_R50%2BRF-S_55-210mm_f5-7.1_IS_STM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 5,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 30,
+  "fields": {
+    "name": "Apple AirPods Pro (2nd Gen)",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "Up to 2x more Active Noise Cancellation, Adaptive Audio, Spatial Audio & USB-C case.",
+    "highlights": "H2 Chip Powered ANC\nConversation Awareness\nUSB-C MagSafe Charging Case\nIP54 Sweat & Water Resistant",
+    "specifications": "Battery: 6 hrs (30 hrs w/ case)\nChip: Apple H2\nEar Tips: XS, S, M, L\nAudio: Personalized Spatial",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "20999.00",
+    "original_price": "24900.00",
+    "rating": "4.8",
+    "reviews_count": 16500,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/AirPods_Pro_%282nd_generation%29.jpg/960px-AirPods_Pro_%282nd_generation%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 13,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 31,
+  "fields": {
+    "name": "Samsung Galaxy Watch 6 (44mm)",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "description": "Sapphire crystal Super AMOLED smartwatch with sleep coaching, ECG & body composition.",
+    "highlights": "44mm Sapphire Crystal Glass\nBody Composition & ECG\nGPS + Fast Wireless Charging\nWear OS by Google",
+    "specifications": "Display: 1.5\" Super AMOLED\nResistance: 5ATM + IP68\nRAM: 2 GB | Storage: 16 GB\nSensors: BIA, HR, SpO2",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "18999.00",
+    "original_price": "32999.00",
+    "rating": "4.5",
+    "reviews_count": 3420,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_S10_5G%2C_SAMSUNG_Galaxy_S22_Ultra.jpg/960px-SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_S10_5G%2C_SAMSUNG_Galaxy_S22_Ultra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 8,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Hot Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 32,
+  "fields": {
+    "name": "Fastrack Revoltt FS1 Pro",
+    "brand": "Fastrack",
+    "category": "Electronics",
+    "description": "1.96\" Super AMOLED arched display smartwatch with SingleSync BT calling & NitroFast charge.",
+    "highlights": "1.96\" Super AMOLED Display\nSingleSync Bluetooth Calling\n110+ Sports Modes\n7-Day Battery Life",
+    "specifications": "Dial Shape: Curved Square\nWater Resistance: IP68\nStrap: Silicone\nWarranty: 1 Year",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "2499.00",
+    "original_price": "7995.00",
+    "rating": "4.2",
+    "reviews_count": 22400,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Black_Olio_Brown_Leather_Strap_Front.jpg/960px-Black_Olio_Brown_Leather_Strap_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 30,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 33,
+  "fields": {
+    "name": "Adidas Ultraboost Light Shoes",
+    "brand": "Adidas",
+    "category": "Fashion",
+    "description": "30% lighter BOOST cushioning for incredible energy return and sock-like Primeknit comfort.",
+    "highlights": "Light BOOST Midsole\nPrimeknit+ Breathable Upper\nContinental Rubber Outsole\nLinear Energy Push System",
+    "specifications": "Type: Road Running\nClosure: Lace-Up\nSole: Continental Grip\nFit: True to size",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "11999.00",
+    "original_price": "18999.00",
+    "rating": "4.7",
+    "reviews_count": 1680,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Adidas_Ultra_Boost_4_running_shoes.jpeg/960px-Adidas_Ultra_Boost_4_running_shoes.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 10,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 34,
+  "fields": {
+    "name": "Puma Velocity Nitro 3",
+    "brand": "Puma",
+    "category": "Fashion",
+    "description": "Versatile cushioned trainer built with Nitro foam & PUMAGRIP all-surface traction.",
+    "highlights": "NITRO Nitrogen-Infused Foam\nPUMAGRIP Rubber Outsole\nEngineered Mesh Upper\nReflective Heel Details",
+    "specifications": "Weight: 264 g\nHeel Drop: 10 mm\nActivity: Running & Gym\nSizes: UK 6 to 11",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "6499.00",
+    "original_price": "10999.00",
+    "rating": "4.5",
+    "reviews_count": 2930,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Puma_Clyde_leather_blue.jpg/960px-Puma_Clyde_leather_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 16,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 35,
+  "fields": {
+    "name": "Ray-Ban Aviator Classic",
+    "brand": "Ray-Ban",
+    "category": "Fashion",
+    "description": "Timeless gold metal frame with UV400 green G-15 crystal lenses and iconic teardrop silhouette.",
+    "highlights": "100% UV400 Polarized Protection\nLightweight Metal Alloy Frame\nIconic Classic Green Lenses\nIncludes Leather Case & Cloth",
+    "specifications": "Lens Width: 58 mm\nBridge: 14 mm\nMaterial: Crystal Glass\nGender: Unisex",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "6990.00",
+    "original_price": "9590.00",
+    "rating": "4.6",
+    "reviews_count": 5120,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ob_Nu_092424_FIC_002_422746891_PicID-Sunglasses_Mirrored_gold-plated_aviator_sunglasses_No_discernable_manufacturer_markings_but_similar_in_appearance_to_Bausch_and_Lomb_glasses_from_the_1960s_Based_on_the_arm_design_the_%2855689931399%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 14,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 36,
+  "fields": {
+    "name": "Wildcraft 35L Laptop Backpack",
+    "brand": "Wildcraft",
+    "category": "Fashion",
+    "description": "Water-repellent college & travel backpack with padded 16\" laptop sleeve & ergonomic back.",
+    "highlights": "35L Large Multi-Compartment\nFits Up to 16\" Laptop\nWater-Repellent Fabric\nSide Bottle Mesh Pockets",
+    "specifications": "Capacity: 35 Litres\nCompartments: 3 Main + Organiser\nMaterial: Ripstop Polyester\nWarranty: 5 Years",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "1499.00",
+    "original_price": "2999.00",
+    "rating": "4.4",
+    "reviews_count": 18600,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+    "stock": 32,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 37,
+  "fields": {
+    "name": "Jack & Jones Casual Bomber Jacket",
+    "brand": "Jack & Jones",
+    "category": "Fashion",
+    "description": "Lightweight quilted everyday bomber jacket with ribbed collar, cuffs, and smooth zip closure.",
+    "highlights": "Regular Fit Everyday Style\nSoft Breathable Poly Lining\nTwo Zippered Side Pockets\nMachine Wash Cold",
+    "specifications": "Fabric: Polyester Shell\nSleeve: Full Sleeve\nPattern: Solid Matte\nSeason: All-Season",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "2299.00",
+    "original_price": "4499.00",
+    "rating": "4.3",
+    "reviews_count": 1940,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Royal_Air_Force_Bomber_Command%2C_1939-1941._C496.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "stock": 15,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "New Arrival"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 38,
+  "fields": {
+    "name": "U.S. Polo Assn. Oxford Shirt",
+    "brand": "U.S. Polo",
+    "category": "Fashion",
+    "description": "Classic woven oxford cotton casual shirt with signature embroidered logo & button-down collar.",
+    "highlights": "100% Soft Oxford Cotton\nTailored Regular Fit\nButton-Down Collar\nBreathable Weave",
+    "specifications": "Material: Pure Cotton\nCare: Machine Wash\nPattern: Solid Classic\nExchange: 7 Days",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "1699.00",
+    "original_price": "2899.00",
+    "rating": "4.4",
+    "reviews_count": 7320,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/DSC_7211_An_older_man_in_a_blue_polo_shirt_reviews_a_menu_or_wine_list_at_a_candlelit_restaurant_table_set_with_wine_glasses_and_a_bottle.jpg/960px-DSC_7211_An_older_man_in_a_blue_polo_shirt_reviews_a_menu_or_wine_list_at_a_candlelit_restaurant_table_set_with_wine_glasses_and_a_bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 27,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 39,
+  "fields": {
+    "name": "Fossil Chronograph Men Watch",
+    "brand": "Fossil",
+    "category": "Fashion",
+    "description": "Stainless steel brushed case paired with genuine leather strap and quartz chronograph dial.",
+    "highlights": "Genuine Brown Leather Strap\nChronograph Stopwatch Dial\n50m Water Resistance\n2 Years International Warranty",
+    "specifications": "Case Size: 44 mm\nMovement: Quartz\nGlass: Mineral Crystal\nClasp: Buckle",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "7995.00",
+    "original_price": "13495.00",
+    "rating": "4.6",
+    "reviews_count": 4810,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Certina_DS_Podium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "stock": 8,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 40,
+  "fields": {
+    "name": "LG 1.5 Ton 5-Star Split AC",
+    "brand": "LG",
+    "category": "Appliances",
+    "description": "AI Convertible 6-in-1 dual inverter split AC with Viraat cooling & HD anti-virus filter.",
+    "highlights": "1.5 Ton | 5 Star Energy\nAI Dual Inverter Compressor\n100% Copper Condenser\nCooling at 55°C Ambient",
+    "specifications": "Capacity: 1.5 Ton\nISEER: 5.2\nRefrigerant: R32 Eco\nWarranty: 10 Yr Compressor",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "43990.00",
+    "original_price": "68990.00",
+    "rating": "4.6",
+    "reviews_count": 8450,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Panasonic_AIR_CONDITIONER_INDOOR_UNIT_CS-C10KJ2.jpg/960px-Panasonic_AIR_CONDITIONER_INDOOR_UNIT_CS-C10KJ2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 5,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Top Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 41,
+  "fields": {
+    "name": "Samsung 253L Double Door Fridge",
+    "brand": "Samsung",
+    "category": "Appliances",
+    "description": "Digital inverter frost-free refrigerator with All-Around Cooling and Moist Fresh Zone.",
+    "highlights": "253L Frost-Free Capacity\nDigital Inverter (Low Noise)\nToughened Glass Shelves\nRuns on Home Inverter",
+    "specifications": "Capacity: 253 Litres\nStar Rating: 3 Star\nDefrost: Frost Free\nWarranty: 20 Yr Compressor",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "25490.00",
+    "original_price": "34990.00",
+    "rating": "4.5",
+    "reviews_count": 6720,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ms_Girlees_Kitchen_RVA_Community_Fridge.jpg/960px-Ms_Girlees_Kitchen_RVA_Community_Fridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 6,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 42,
+  "fields": {
+    "name": "Bajaj 20L Solo Microwave Oven",
+    "brand": "Bajaj",
+    "category": "Appliances",
+    "description": "Compact 20L microwave for quick reheating, defrosting & everyday Indian cooking.",
+    "highlights": "20L Family-Sized Cavity\n5 Power Levels & Timer\nJog Dial Mechanical Controls\nEasy-Clean Powder Coated Interior",
+    "specifications": "Capacity: 20 Litres\nPower: 800W\nType: Solo\nWarranty: 1 Year",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "5499.00",
+    "original_price": "7990.00",
+    "rating": "4.2",
+    "reviews_count": 5630,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/EFTA00001866_-_Compact_kitchenette_with_a_microwave_sink_and_countertop_appliances_including_an_M9_UltraClave_sterilizer.jpg/960px-EFTA00001866_-_Compact_kitchenette_with_a_microwave_sink_and_countertop_appliances_including_an_M9_UltraClave_sterilizer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 14,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 43,
+  "fields": {
+    "name": "Dyson V8 Absolute Vacuum",
+    "brand": "Dyson",
+    "category": "Appliances",
+    "description": "Cord-free lightweight stick vacuum with De-tangling Motorbar and 40 min fade-free suction.",
+    "highlights": "Up to 40 Mins Cordless Run\nWhole-Machine HEPA Filtration\nConverts to Handheld Easily\nHygienic Point-and-Shoot Bin",
+    "specifications": "Suction: 115 AW\nWeight: 2.5 kg\nCharge Time: 5 hrs\nTools: 4 Attachments",
+    "warranty": "1 Year Manufacturer Warranty",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "28900.00",
+    "original_price": "44900.00",
+    "rating": "4.7",
+    "reviews_count": 2910,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dyson_V6_cordless_stick_vacuum.jpg/960px-Dyson_V6_cordless_stick_vacuum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 4,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 44,
+  "fields": {
+    "name": "Hawkins Contura Pressure Cooker 5L",
+    "brand": "Hawkins",
+    "category": "Home & Kitchen",
+    "description": "Hard-anodized curved body cooker for easy stirring, faster heating & zero corrosion.",
+    "highlights": "5L Hard Anodized Aluminium\nStays Looking New for Years\nRounded Sides for Easy Stirring\nStay-Cool Bakelite Handle",
+    "specifications": "Capacity: 5 Litres\nBase: Gas Stove Compatible\nThickness: 3.25 mm\nWarranty: 5 Years",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "1849.00",
+    "original_price": "2450.00",
+    "rating": "4.6",
+    "reviews_count": 29400,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Pressure_cooker_releasing_water_vapor.jpg/960px-Pressure_cooker_releasing_water_vapor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 40,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 45,
+  "fields": {
+    "name": "Pigeon Ceramic Dinner Set (18 pcs)",
+    "brand": "Pigeon",
+    "category": "Home & Kitchen",
+    "description": "Microwave-safe glossy bone-china style dining set serving 6 with subtle gold rim accent.",
+    "highlights": "18 Pieces (Service for 6)\nLead-Free & Food-Grade\nMicrowave & Dishwasher Safe\nScratch-Resistant Glaze",
+    "specifications": "Includes: 6 Dinner, 6 Side, 6 Bowls\nFinish: Matte White\nWeight: 4.8 kg",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "2199.00",
+    "original_price": "3999.00",
+    "rating": "4.4",
+    "reviews_count": 3890,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_porcelain_plate_from_a_military_service%2C_Imperial_Porcelain_Manufactury%2C1829_%28Les_Grenadiers_du_Palais%29.jpg/960px-A_porcelain_plate_from_a_military_service%2C_Imperial_Porcelain_Manufactury%2C1829_%28Les_Grenadiers_du_Palais%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 17,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Hot Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 46,
+  "fields": {
+    "name": "Cello H2O Stainless Bottle Pack (2)",
+    "brand": "Cello",
+    "category": "Home & Kitchen",
+    "description": "Twin pack of 1L lightweight stainless steel fridge bottles with leak-proof screw caps.",
+    "highlights": "Pack of 2 x 1L Bottles\n304 Grade Rust-Free Steel\nOdour-Free & BPA-Free\nFits Fridge & Car Holders",
+    "specifications": "Capacity: 1000 ml each\nType: Single Wall\nCare: Easy Wash",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "699.00",
+    "original_price": "1199.00",
+    "rating": "4.4",
+    "reviews_count": 15400,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Multiple_reusable_water_bottles.jpg/960px-Multiple_reusable_water_bottles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 48,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 47,
+  "fields": {
+    "name": "L’Oreal Hyaluronic Moisture Shampoo",
+    "brand": "L’Oreal",
+    "category": "Beauty",
+    "description": "72-hour deep hydration shampoo infused with Hyaluronic Acid for plump, bouncy hair.",
+    "highlights": "Infused with Hyaluronic Acid\n72H Weightless Moisture Lock\nAdds Volume & Shine\nLarge 650 ml Pump Bottle",
+    "specifications": "Volume: 650 ml\nHair Type: Dry & Dehydrated\nParaben-Free: Yes",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "Non-Returnable (Replace if Damaged)",
+    "price": "449.00",
+    "original_price": "799.00",
+    "rating": "4.5",
+    "reviews_count": 19800,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Dove_shampoo_bottle_in_black_background.jpg/960px-Dove_shampoo_bottle_in_black_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 38,
+    "delivery_text": "₹40 delivery (Free above ₹499)",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 48,
+  "fields": {
+    "name": "Cetaphil Gentle Skin Cleanser 250ml",
+    "brand": "Cetaphil",
+    "category": "Beauty",
+    "description": "Dermatologist-recommended non-foaming face wash for sensitive & dry skin with Niacinamide.",
+    "highlights": "Soap-Free & Fragrance-Free\nDefends 5 Signs of Sensitivity\nWith Vitamin B3 & Panthenol\nHydrates While Cleansing",
+    "specifications": "Volume: 250 ml\nSkin Type: Dry to Normal\npH Balanced: Yes",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "Non-Returnable (Replace if Damaged)",
+    "price": "399.00",
+    "original_price": "479.00",
+    "rating": "4.7",
+    "reviews_count": 34500,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Luna_Naturals_Soap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "stock": 50,
+    "delivery_text": "₹40 delivery (Free above ₹499)",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 49,
+  "fields": {
+    "name": "Lakme Absolute Matte Lipstick",
+    "brand": "Lakme",
+    "category": "Beauty",
+    "description": "Rich one-stroke velvet matte color enriched with Argan oil for soft 16-hour comfort.",
+    "highlights": "One-Stroke Intense Pigment\n16-Hour Matte Comfort\nArgan Oil Enriched\nLightweight Non-Drying",
+    "specifications": "Shade: Rose Espresso\nWeight: 3.6 g\nFinish: Velvet Matte",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "Non-Returnable (Replace if Damaged)",
+    "price": "499.00",
+    "original_price": "799.00",
+    "rating": "4.3",
+    "reviews_count": 12100,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bharathanaatyam_at_Kerala_school_kalolsavam_3.jpg/960px-Bharathanaatyam_at_Kerala_school_kalolsavam_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 29,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Trending"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 50,
+  "fields": {
+    "name": "Cosco Torino Size 5 Football",
+    "brand": "Cosco",
+    "category": "Sports",
+    "description": "Hand-stitched waterproof PU football with butyl bladder for consistent bounce & durability.",
+    "highlights": "Official Size 5 Match Ball\n32-Panel Hand-Stitched PU\nHigh Air-Retention Bladder\nAll-Weather Water Resistant",
+    "specifications": "Size: 5\nMaterial: PU Leather\nSurface: Grass & Turf",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "699.00",
+    "original_price": "1099.00",
+    "rating": "4.4",
+    "reviews_count": 9870,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 35,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 51,
+  "fields": {
+    "name": "Boldfit Rubber Yoga Mat (6mm)",
+    "brand": "Boldfit",
+    "category": "Sports",
+    "description": "Extra-thick anti-slip EVA yoga & workout mat with carry strap for joint-safe home fitness.",
+    "highlights": "6mm High-Density Cushion\nDual-Sided Anti-Slip Grip\nSweat & Water Resistant\nFree Carry Strap Included",
+    "specifications": "Dimensions: 183 x 61 cm\nThickness: 6 mm\nMaterial: Eco EVA",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "7 Days Easy Replacement",
+    "price": "599.00",
+    "original_price": "1499.00",
+    "rating": "4.5",
+    "reviews_count": 16200,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/A_woman_prepares_for_her_yoga_routine.jpg/960px-A_woman_prepares_for_her_yoga_routine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 44,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Hot Deal"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 52,
+  "fields": {
+    "name": "Atomic Habits by James Clear",
+    "brand": "Penguin",
+    "category": "Books",
+    "description": "The global bestselling guide to building good habits, breaking bad ones, and mastering tiny changes.",
+    "highlights": "Original Paperback Edition\nProven 4-Step Habit Framework\n320 Pages Crisp Print\n#1 International Bestseller",
+    "specifications": "Author: James Clear\nPublisher: Penguin Random House\nPages: 320\nLanguage: English",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "Non-Returnable (Replace if Damaged)",
+    "price": "499.00",
+    "original_price": "799.00",
+    "rating": "4.9",
+    "reviews_count": 64500,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Brazil%2C_the_Amazons_and_the_coast_%281879%29_%2814596677970%29.jpg/960px-Brazil%2C_the_Amazons_and_the_coast_%281879%29_%2814596677970%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 50,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 53,
+  "fields": {
+    "name": "The Psychology of Money",
+    "brand": "Jaico",
+    "category": "Books",
+    "description": "Timeless lessons on wealth, greed, and happiness by award-winning author Morgan Housel.",
+    "highlights": "International Bestseller\n19 Short Captivating Stories\nPaperback Edition\nIdeal for Young Earners",
+    "specifications": "Author: Morgan Housel\nPublisher: Jaico\nPages: 252\nLanguage: English",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "Non-Returnable (Replace if Damaged)",
+    "price": "329.00",
+    "original_price": "399.00",
+    "rating": "4.8",
+    "reviews_count": 52100,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Finance_Minister_unveils_book_on_money_laundering_and_terrorism_financing%2C_Dhaka%2C_2015-07-06_%28PID-0058968%29.jpg/960px-Finance_Minister_unveils_book_on_money_laundering_and_terrorism_financing%2C_Dhaka%2C_2015-07-06_%28PID-0058968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stock": 46,
+    "delivery_text": "₹40 delivery (Free above ₹499)",
+    "is_assured": true,
+    "badge": "Bestseller"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 54,
+  "fields": {
+    "name": "Tata Tea Gold Leaf (1 kg)",
+    "brand": "Tata",
+    "category": "Grocery",
+    "description": "Signature blend of 85% Assam CTC and 15% gently rolled long leaves for rich aroma.",
+    "highlights": "Rich Aroma & Strong Taste\n15% Long Leaf Blend\nHygienic Fresh-Lock Pack\nValue Family Pack (1 kg)",
+    "specifications": "Weight: 1 kg\nShelf Life: 12 Months\nOrigin: Assam, India",
+    "warranty": "No Warranty (Quality Checked)",
+    "return_policy": "Non-Returnable (Replace if Damaged)",
+    "price": "549.00",
+    "original_price": "690.00",
+    "rating": "4.6",
+    "reviews_count": 28400,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80",
+    "stock": 42,
+    "delivery_text": "Free delivery by Tomorrow",
+    "is_assured": true,
+    "badge": "Value Pick"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 1,
+  "fields": {
+    "name": "Dindigul Thalappakatti",
+    "location": "T. Nagar, Chennai",
+    "cuisine": "Biryani, South Indian, Chettinad",
+    "rating": "4.6",
+    "reviews_count": 12400,
+    "delivery_time_mins": 26,
+    "delivery_time_label": "25-30 mins",
+    "distance_km": "2.1",
+    "cost_for_two": 550,
+    "offer_text": "₹125 OFF above ₹249",
+    "is_pure_veg": false,
+    "is_promoted": true,
+    "image": "restaurants/biryani.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 2,
+  "fields": {
+    "name": "Sangeetha Veg Restaurant",
+    "location": "Adyar, Chennai",
+    "cuisine": "Pure Veg, South Indian, Tiffin, Sweets",
+    "rating": "4.7",
+    "reviews_count": 18200,
+    "delivery_time_mins": 20,
+    "delivery_time_label": "18-25 mins",
+    "distance_km": "1.4",
+    "cost_for_two": 300,
+    "offer_text": "40% OFF up to ₹80",
+    "is_pure_veg": true,
+    "is_promoted": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Masala_Dosa_in_Banana_Leaf_with_Chutney.jpg/960px-Masala_Dosa_in_Banana_Leaf_with_Chutney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 3,
+  "fields": {
+    "name": "Oven Story Pizza",
+    "location": "Velachery, Chennai",
+    "cuisine": "Pizza, Italian, Garlic Bread, Desserts",
+    "rating": "4.4",
+    "reviews_count": 6800,
+    "delivery_time_mins": 32,
+    "delivery_time_label": "28-35 mins",
+    "distance_km": "3.0",
+    "cost_for_two": 600,
+    "offer_text": "FLAT ₹150 OFF",
+    "is_pure_veg": false,
+    "is_promoted": false,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 4,
+  "fields": {
+    "name": "KFC Express",
+    "location": "Anna Nagar, Chennai",
+    "cuisine": "Burgers, Fried Chicken, Fast Food",
+    "rating": "4.3",
+    "reviews_count": 9500,
+    "delivery_time_mins": 22,
+    "delivery_time_label": "20-25 mins",
+    "distance_km": "1.8",
+    "cost_for_two": 450,
+    "offer_text": "FREE Delivery + 20% OFF",
+    "is_pure_veg": false,
+    "is_promoted": true,
+    "image": "restaurants/kfc.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 5,
+  "fields": {
+    "name": "Punjabi Dhaba & Grill",
+    "location": "Nungambakkam, Chennai",
+    "cuisine": "North Indian, Tandoor, Curries, Naan",
+    "rating": "4.5",
+    "reviews_count": 7100,
+    "delivery_time_mins": 34,
+    "delivery_time_label": "30-40 mins",
+    "distance_km": "3.8",
+    "cost_for_two": 500,
+    "offer_text": "50% OFF up to ₹100",
+    "is_pure_veg": false,
+    "is_promoted": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tandoori_platter_%288523839336%29.jpg/960px-Tandoori_platter_%288523839336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 6,
+  "fields": {
+    "name": "Chai & Wok House",
+    "location": "OMR, Chennai",
+    "cuisine": "Chinese, Momos, Noodles, Beverages",
+    "rating": "4.4",
+    "reviews_count": 5200,
+    "delivery_time_mins": 24,
+    "delivery_time_label": "22-28 mins",
+    "distance_km": "2.4",
+    "cost_for_two": 350,
+    "offer_text": "30% OFF up to ₹75",
+    "is_pure_veg": false,
+    "is_promoted": false,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Chilli_Momos_%26_Indo-Chinese_Hakka_Noodles_Combo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 7,
+  "fields": {
+    "name": "Saravana Bhavan Heritage",
+    "location": "Mylapore, Chennai",
+    "cuisine": "Pure Veg, South Indian, Meals, Sweets",
+    "rating": "4.6",
+    "reviews_count": 24800,
+    "delivery_time_mins": 22,
+    "delivery_time_label": "20-25 mins",
+    "distance_km": "1.9",
+    "cost_for_two": 320,
+    "offer_text": "30% OFF up to ₹90",
+    "is_pure_veg": true,
+    "is_promoted": true,
+    "image": "restaurants/dosa.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 8,
+  "fields": {
+    "name": "Buhari Royal Kitchen",
+    "location": "Mount Road, Chennai",
+    "cuisine": "Biryani, Mughlai, Kebabs, Starters",
+    "rating": "4.5",
+    "reviews_count": 15900,
+    "delivery_time_mins": 28,
+    "delivery_time_label": "25-35 mins",
+    "distance_km": "2.8",
+    "cost_for_two": 600,
+    "offer_text": "₹150 OFF above ₹399",
+    "is_pure_veg": false,
+    "is_promoted": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 9,
+  "fields": {
+    "name": "Burger King Express",
+    "location": "Express Avenue, Chennai",
+    "cuisine": "Burgers, Wraps, Fries, Shakes",
+    "rating": "4.4",
+    "reviews_count": 11200,
+    "delivery_time_mins": 21,
+    "delivery_time_label": "18-24 mins",
+    "distance_km": "1.6",
+    "cost_for_two": 400,
+    "offer_text": "50% OFF up to ₹100",
+    "is_pure_veg": false,
+    "is_promoted": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Child_enjoys_a_meal_at_a_restaurant_with_a_burger%2C_fries%2C_and_ketchup.jpg/960px-Child_enjoys_a_meal_at_a_restaurant_with_a_burger%2C_fries%2C_and_ketchup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.restaurant",
+  "pk": 10,
+  "fields": {
+    "name": "The Dessert & Bakery Co.",
+    "location": "Besant Nagar, Chennai",
+    "cuisine": "Desserts, Cakes, Pastries, Beverages",
+    "rating": "4.8",
+    "reviews_count": 8400,
+    "delivery_time_mins": 23,
+    "delivery_time_label": "20-28 mins",
+    "distance_km": "2.2",
+    "cost_for_two": 380,
+    "offer_text": "20% OFF + Free Brownie",
+    "is_pure_veg": true,
+    "is_promoted": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dessert_Platter.jpg/960px-Dessert_Platter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 1,
+  "fields": {
+    "restaurant": 1,
+    "name": "Mutton Dum Biryani",
+    "category": "Biryani",
+    "description": "Signature short-grain seeraga samba rice slow-cooked with tender mutton, hand-ground Dindigul spices, served with raita and dalcha.",
+    "price": "349.00",
+    "original_price": "399.00",
+    "rating": "4.8",
+    "reviews_count": 4120,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mutton_biryani.JPG/960px-Mutton_biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 2,
+  "fields": {
+    "restaurant": 1,
+    "name": "Chicken 65 Biryani",
+    "category": "Biryani",
+    "description": "Aromatic Thalappakatti biryani layered with crispy spiced Chicken 65 bites, boiled egg, and fresh mint.",
+    "price": "299.00",
+    "original_price": "349.00",
+    "rating": "4.7",
+    "reviews_count": 3290,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chicken_65_Biryani.jpg/960px-Chicken_65_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 3,
+  "fields": {
+    "restaurant": 1,
+    "name": "Pepper Chicken Dry",
+    "category": "Starters",
+    "description": "Fiery Chettinad starter tossed with crushed black pepper, curry leaves, shallots, and roasted fennel.",
+    "price": "269.00",
+    "original_price": null,
+    "rating": "4.5",
+    "reviews_count": 1180,
+    "is_veg": false,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ChickenChettinad.JPG/960px-ChickenChettinad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 4,
+  "fields": {
+    "restaurant": 1,
+    "name": "Veg Thalappakatti Biryani",
+    "category": "Biryani",
+    "description": "Fragrant seeraga samba biryani loaded with garden vegetables, paneer cubes, and aromatic spices.",
+    "price": "229.00",
+    "original_price": "269.00",
+    "rating": "4.4",
+    "reviews_count": 840,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "menu/biryani.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 5,
+  "fields": {
+    "restaurant": 1,
+    "name": "Madurai Jigarthanda Special",
+    "category": "Beverages",
+    "description": "Chilled Madurai classic made with condensed milk, badam pisin, nannari syrup, and creamy basundi scoop.",
+    "price": "139.00",
+    "original_price": null,
+    "rating": "4.9",
+    "reviews_count": 2100,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 6,
+  "fields": {
+    "restaurant": 2,
+    "name": "Ghee Roast Masala Dosa",
+    "category": "Tiffin & Dosa",
+    "description": "Paper-thin golden crepe roasted in pure cow ghee, stuffed with spiced potato masala. Served with sambar & 3 chutneys.",
+    "price": "135.00",
+    "original_price": "159.00",
+    "rating": "4.8",
+    "reviews_count": 5400,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/South_Indian_ghee_roast_masala_dosa_on_banana_leaves_with_sambar%2C_chutneys%2C_and_filter_coffee_at_Rameshwaram_Cafe_in_Bengaluru_Airport%2C_India.jpg/960px-South_Indian_ghee_roast_masala_dosa_on_banana_leaves_with_sambar%2C_chutneys%2C_and_filter_coffee_at_Rameshwaram_Cafe_in_Bengaluru_Airport%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 7,
+  "fields": {
+    "restaurant": 2,
+    "name": "Mini Tiffin Combo",
+    "category": "Tiffin & Dosa",
+    "description": "Classic platter: 1 Idli, 1 Medu Vada, Mini Pongal, Mini Masala Dosa, and sweet Rava Kesari with chutneys.",
+    "price": "165.00",
+    "original_price": "199.00",
+    "rating": "4.7",
+    "reviews_count": 4150,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dosa%2Cidli_and_bade.jpg/960px-Dosa%2Cidli_and_bade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 8,
+  "fields": {
+    "restaurant": 2,
+    "name": "Medu Vada (2 pcs)",
+    "category": "Starters",
+    "description": "Crispy exterior and fluffy urad dal center seasoned with cracked pepper, ginger, and curry leaves.",
+    "price": "75.00",
+    "original_price": null,
+    "rating": "4.5",
+    "reviews_count": 1920,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Urad_Dal_Vada_aka_Ulundu_vada.jpg/960px-Urad_Dal_Vada_aka_Ulundu_vada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 9,
+  "fields": {
+    "restaurant": 2,
+    "name": "Kumbakonam Filter Coffee",
+    "category": "Beverages",
+    "description": "Strong freshly brewed brass-filter decoction frothed to perfection with hot creamy milk.",
+    "price": "45.00",
+    "original_price": null,
+    "rating": "4.9",
+    "reviews_count": 6800,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Filter_Coffee.png"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 10,
+  "fields": {
+    "restaurant": 2,
+    "name": "Veg Fried Rice",
+    "category": "Main Course",
+    "description": "Wok-tossed long-grain rice with crisp carrots, beans, spring onions, and subtle soy seasoning.",
+    "price": "185.00",
+    "original_price": "215.00",
+    "rating": "4.3",
+    "reviews_count": 960,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Veg_Chinese_Fried_Rice_Recipe_By_Sonia_Goyal.jpg/960px-Veg_Chinese_Fried_Rice_Recipe_By_Sonia_Goyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 11,
+  "fields": {
+    "restaurant": 3,
+    "name": "Farmhouse Cheese Burst Pizza",
+    "category": "Pizzas",
+    "description": "Loaded with molten mozzarella crust, crisp bell peppers, sweet corn, olives, onions, and Italian herb oil.",
+    "price": "349.00",
+    "original_price": "449.00",
+    "rating": "4.6",
+    "reviews_count": 2340,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 12,
+  "fields": {
+    "restaurant": 3,
+    "name": "Tandoori Chicken Tikka Pizza",
+    "category": "Pizzas",
+    "description": "Smoky char-grilled chicken tikka chunks, red paprika, onions, and mint mayo drizzle over rich tomato sauce.",
+    "price": "399.00",
+    "original_price": "499.00",
+    "rating": "4.7",
+    "reviews_count": 2910,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tandoori_Paneer_Pizza_from_India.jpg/960px-Tandoori_Paneer_Pizza_from_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 13,
+  "fields": {
+    "restaurant": 3,
+    "name": "Peri Peri Paneer Pizza",
+    "category": "Pizzas",
+    "description": "Fiery peri-peri glazed paneer cubes, jalapenos, cheddar-mozzarella blend on hand-stretched crust.",
+    "price": "369.00",
+    "original_price": null,
+    "rating": "4.5",
+    "reviews_count": 1320,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 14,
+  "fields": {
+    "restaurant": 3,
+    "name": "Cheesy Garlic Breadsticks",
+    "category": "Sides",
+    "description": "Warm butter-baked dough sticks stuffed with gooey mozzarella, roasted garlic, and oregano. With dip.",
+    "price": "159.00",
+    "original_price": "199.00",
+    "rating": "4.4",
+    "reviews_count": 1480,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Korean_cream_cheese_garlic_bread.jpg/960px-Korean_cream_cheese_garlic_bread.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 15,
+  "fields": {
+    "restaurant": 3,
+    "name": "Warm Choco Lava Cake",
+    "category": "Desserts",
+    "description": "Rich dark chocolate sponge cake hiding a luscious molten chocolate center that oozes on every bite.",
+    "price": "119.00",
+    "original_price": null,
+    "rating": "4.8",
+    "reviews_count": 3650,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 16,
+  "fields": {
+    "restaurant": 4,
+    "name": "Hot & Crispy Bucket (4 pcs)",
+    "category": "Buckets & Chicken",
+    "description": "Four pieces of signature golden crunchy bone-in chicken marinated in secret spices with garlic mayo dip.",
+    "price": "399.00",
+    "original_price": "499.00",
+    "rating": "4.6",
+    "reviews_count": 3800,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "menu/kfc.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 17,
+  "fields": {
+    "restaurant": 4,
+    "name": "Zinger Classic Burger",
+    "category": "Burgers",
+    "description": "Crunchy spicy chicken fillet layered with crisp lettuce, melted cheddar cheese, and signature tandoori mayo.",
+    "price": "199.00",
+    "original_price": "239.00",
+    "rating": "4.5",
+    "reviews_count": 4200,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Burger-King-Chicken-Tenders.jpg/960px-Burger-King-Chicken-Tenders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 18,
+  "fields": {
+    "restaurant": 4,
+    "name": "Veg Krisper Burger",
+    "category": "Burgers",
+    "description": "Golden crunchy mixed-veggie patty topped with creamy mayo and shredded lettuce inside a toasted sesame bun.",
+    "price": "119.00",
+    "original_price": null,
+    "rating": "4.2",
+    "reviews_count": 1290,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fancy_Veggie_Burger_and_Fries_-_Joe%27s_Burger_House_2024-07-07.jpg/960px-Fancy_Veggie_Burger_and_Fries_-_Joe%27s_Burger_House_2024-07-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 19,
+  "fields": {
+    "restaurant": 4,
+    "name": "Peri Peri French Fries (Large)",
+    "category": "Sides",
+    "description": "Crispy golden potato fries generously dusted with tangy smoky peri-peri spice blend.",
+    "price": "129.00",
+    "original_price": "159.00",
+    "rating": "4.4",
+    "reviews_count": 2100,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/French_Fries_in_a_bowl%2C_Nov_2026.jpg/960px-French_Fries_in_a_bowl%2C_Nov_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 20,
+  "fields": {
+    "restaurant": 4,
+    "name": "Krushers Chilled Lime Soda",
+    "category": "Beverages",
+    "description": "Refreshing sparkling lemon cooler with crushed ice and fresh mint leaves.",
+    "price": "89.00",
+    "original_price": null,
+    "rating": "4.3",
+    "reviews_count": 750,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/MojitoReydelmojito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 21,
+  "fields": {
+    "restaurant": 5,
+    "name": "Butter Chicken Masala",
+    "category": "Curries",
+    "description": "Char-grilled boneless chicken simmered in velvety tomato-cashew gravy finished with butter, cream, and kasuri methi.",
+    "price": "319.00",
+    "original_price": "369.00",
+    "rating": "4.8",
+    "reviews_count": 3410,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Chicken_makhani.jpg/960px-Chicken_makhani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 22,
+  "fields": {
+    "restaurant": 5,
+    "name": "Paneer Butter Masala",
+    "category": "Curries",
+    "description": "Pillowy fresh cottage cheese cubes bathed in mildly spiced buttery makhani tomato gravy.",
+    "price": "269.00",
+    "original_price": "310.00",
+    "rating": "4.7",
+    "reviews_count": 2850,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "menu/punjabi.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 23,
+  "fields": {
+    "restaurant": 5,
+    "name": "Garlic Butter Naan (2 pcs)",
+    "category": "Breads",
+    "description": "Clay-oven blistered flatbreads brushed generously with roasted garlic butter and fresh coriander.",
+    "price": "99.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 2100,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Butter_Naan_with_three_different_Indian_curry.jpg/960px-Butter_Naan_with_three_different_Indian_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 24,
+  "fields": {
+    "restaurant": 5,
+    "name": "Slow-Cooked Dal Makhani",
+    "category": "Curries",
+    "description": "Whole black urad lentils simmered overnight with cream and smoked ghee for authentic dhaba richness.",
+    "price": "229.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 1640,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://live.staticflickr.com/7415/27596376502_0a9b06d594_b.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 25,
+  "fields": {
+    "restaurant": 5,
+    "name": "Sweet Punjabi Lassi",
+    "category": "Beverages",
+    "description": "Thick churned yogurt cooler topped with malai, crushed cardamom, and roasted pistachio slivers.",
+    "price": "95.00",
+    "original_price": null,
+    "rating": "4.7",
+    "reviews_count": 1230,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 26,
+  "fields": {
+    "restaurant": 6,
+    "name": "Veg Hakka Noodles",
+    "category": "Noodles & Rice",
+    "description": "Smoky high-flame wok-tossed noodles with crisp julienned veggies, spring onion greens, and light soy.",
+    "price": "179.00",
+    "original_price": "219.00",
+    "rating": "4.5",
+    "reviews_count": 1890,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Indian_Veg_Chowmein.jpg/960px-Indian_Veg_Chowmein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 27,
+  "fields": {
+    "restaurant": 6,
+    "name": "Steamed Chicken Momos (8 pcs)",
+    "category": "Momos & Starters",
+    "description": "Delicate pleated dumplings filled with juicy minced chicken and ginger, paired with fiery red sesame chutney.",
+    "price": "159.00",
+    "original_price": "189.00",
+    "rating": "4.6",
+    "reviews_count": 2420,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Chicken_Momo_-_Howrah_2013-10-10_3254.JPG/960px-Chicken_Momo_-_Howrah_2013-10-10_3254.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 28,
+  "fields": {
+    "restaurant": 6,
+    "name": "Crispy Chilli Paneer",
+    "category": "Momos & Starters",
+    "description": "Golden fried paneer tossed with bell peppers, green chillies, garlic, and glossy Indo-Chinese glaze.",
+    "price": "219.00",
+    "original_price": null,
+    "rating": "4.5",
+    "reviews_count": 1340,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chilly_Paneer_01.jpg/960px-Chilly_Paneer_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 29,
+  "fields": {
+    "restaurant": 6,
+    "name": "Chicken Schezwan Fried Rice",
+    "category": "Noodles & Rice",
+    "description": "Spicy stir-fried rice packed with shredded chicken, scrambled egg, crunchy veggies, and house Schezwan sauce.",
+    "price": "229.00",
+    "original_price": "269.00",
+    "rating": "4.4",
+    "reviews_count": 1150,
+    "is_veg": false,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 30,
+  "fields": {
+    "restaurant": 6,
+    "name": "Masala Chai Flask (Serves 3)",
+    "category": "Beverages",
+    "description": "Aromatic Assam tea slow-boiled with crushed ginger, green cardamom, and fresh creamy milk in a hot flask.",
+    "price": "119.00",
+    "original_price": null,
+    "rating": "4.8",
+    "reviews_count": 2760,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/wkhg581762773124.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 31,
+  "fields": {
+    "restaurant": 7,
+    "name": "Special South Indian Full Meals",
+    "category": "Meals",
+    "description": "Steaming rice, sambar, rasam, vatha kuzhambu, kootu, poriyal, appalam, curd & payasam.",
+    "price": "189.00",
+    "original_price": "229.00",
+    "rating": "4.8",
+    "reviews_count": 6200,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "menu/dosa.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 32,
+  "fields": {
+    "restaurant": 7,
+    "name": "Ven Pongal & Vada Combo",
+    "category": "Tiffin & Dosa",
+    "description": "Melt-in-mouth ghee pepper pongal paired with crispy medu vada and spicy sambar.",
+    "price": "125.00",
+    "original_price": "149.00",
+    "rating": "4.7",
+    "reviews_count": 3890,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg/960px-Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 33,
+  "fields": {
+    "restaurant": 7,
+    "name": "Onion Rava Masala Dosa",
+    "category": "Tiffin & Dosa",
+    "description": "Lacy crispy semolina crepe studded with onions, green chillies & cashews.",
+    "price": "145.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 2410,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rava_Mysore_Dosa.jpg/960px-Rava_Mysore_Dosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 34,
+  "fields": {
+    "restaurant": 7,
+    "name": "Podi Idli (Ghee Tossed)",
+    "category": "Starters",
+    "description": "Soft mini idlis coated generously in roasted lentil podi and fragrant cow ghee.",
+    "price": "115.00",
+    "original_price": "139.00",
+    "rating": "4.7",
+    "reviews_count": 3120,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Idli_Podi.jpg/960px-Idli_Podi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 35,
+  "fields": {
+    "restaurant": 7,
+    "name": "Badam Halwa Cup (100g)",
+    "category": "Desserts",
+    "description": "Slow-simmered royal almond sweet enriched with saffron strands and pure ghee.",
+    "price": "135.00",
+    "original_price": null,
+    "rating": "4.9",
+    "reviews_count": 1980,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 36,
+  "fields": {
+    "restaurant": 8,
+    "name": "Original Chicken 65 (1951 Recipe)",
+    "category": "Starters",
+    "description": "The legendary crisp red spiced deep-fried boneless chicken born at Buhari.",
+    "price": "279.00",
+    "original_price": "329.00",
+    "rating": "4.9",
+    "reviews_count": 7800,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chicken_65_%28Dish%29.jpg/960px-Chicken_65_%28Dish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 37,
+  "fields": {
+    "restaurant": 8,
+    "name": "Hyderabadi Chicken Dum Biryani",
+    "category": "Biryani",
+    "description": "Long-grain saffron basmati slow-sealed with marinated chicken, mint & fried onions.",
+    "price": "319.00",
+    "original_price": "369.00",
+    "rating": "4.7",
+    "reviews_count": 5120,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_Dum_Biryani_03.jpg/960px-Chicken_Dum_Biryani_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 38,
+  "fields": {
+    "restaurant": 8,
+    "name": "Mutton Seekh Kebab (6 pcs)",
+    "category": "Kebabs",
+    "description": "Juicy minced mutton skewers char-grilled over glowing charcoal with mint chutney.",
+    "price": "349.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 1840,
+    "is_veg": false,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 39,
+  "fields": {
+    "restaurant": 8,
+    "name": "Paneer Tikka Masala Roll",
+    "category": "Rolls",
+    "description": "Flaky paratha wrapped around smoky paneer tikka, onions & tangy green chutney.",
+    "price": "189.00",
+    "original_price": "219.00",
+    "rating": "4.4",
+    "reviews_count": 1290,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://live.staticflickr.com/65535/50355867552_d7bd1e6335_b.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 40,
+  "fields": {
+    "restaurant": 8,
+    "name": "Rose Falooda Royal",
+    "category": "Beverages",
+    "description": "Chilled rose milk layered with vermicelli, sabja seeds, jelly & vanilla scoop.",
+    "price": "149.00",
+    "original_price": null,
+    "rating": "4.7",
+    "reviews_count": 2310,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 41,
+  "fields": {
+    "restaurant": 9,
+    "name": "Crispy Veg Whopper",
+    "category": "Burgers",
+    "description": "Signature flame-style mega veg patty with tomatoes, lettuce, pickles & creamy mayo.",
+    "price": "169.00",
+    "original_price": "219.00",
+    "rating": "4.5",
+    "reviews_count": 4200,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 42,
+  "fields": {
+    "restaurant": 9,
+    "name": "Fiery Chicken Whopper",
+    "category": "Burgers",
+    "description": "Spicy juicy grilled chicken patty stacked high in a toasted XL sesame bun.",
+    "price": "219.00",
+    "original_price": "269.00",
+    "rating": "4.6",
+    "reviews_count": 3890,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 43,
+  "fields": {
+    "restaurant": 9,
+    "name": "Cheesy Loaded Fries",
+    "category": "Sides",
+    "description": "Golden fries smothered with warm cheddar cheese sauce and sliced jalapenos.",
+    "price": "149.00",
+    "original_price": "179.00",
+    "rating": "4.4",
+    "reviews_count": 2150,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 44,
+  "fields": {
+    "restaurant": 9,
+    "name": "Crispy Paneer Wrap",
+    "category": "Wraps",
+    "description": "Soft tortilla loaded with crunchy paneer strips, lettuce & chipotle sauce.",
+    "price": "159.00",
+    "original_price": null,
+    "rating": "4.3",
+    "reviews_count": 1480,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Smoked_chicken_and_avocado_wrap.jpg/960px-Smoked_chicken_and_avocado_wrap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 45,
+  "fields": {
+    "restaurant": 9,
+    "name": "Thick Oreo Chocolate Shake",
+    "category": "Beverages",
+    "description": "Creamy milkshake blended thick with crushed Oreo cookies & chocolate drizzle.",
+    "price": "159.00",
+    "original_price": "199.00",
+    "rating": "4.8",
+    "reviews_count": 3420,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Oreo_Thick_Shake_-_Gujarat_-_SHAILI_018.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 46,
+  "fields": {
+    "restaurant": 10,
+    "name": "Belgian Chocolate Truffle Pastry",
+    "category": "Cakes & Pastries",
+    "description": "Silky 70% dark chocolate ganache layered between moist cocoa sponge.",
+    "price": "169.00",
+    "original_price": "209.00",
+    "rating": "4.9",
+    "reviews_count": 3600,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pain_au_chocolat_Luc_Viatour.jpg/960px-Pain_au_chocolat_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 47,
+  "fields": {
+    "restaurant": 10,
+    "name": "Red Velvet Cream Cheese Jar",
+    "category": "Cakes & Pastries",
+    "description": "Classic crimson velvet crumbs layered with tangy whipped cream cheese frosting.",
+    "price": "219.00",
+    "original_price": "259.00",
+    "rating": "4.8",
+    "reviews_count": 2410,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://live.staticflickr.com/3437/3258135934_6e53cd6908_m.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 48,
+  "fields": {
+    "restaurant": 10,
+    "name": "Walnut Fudge Brownie",
+    "category": "Brownies",
+    "description": "Crackly-top gooey dark chocolate brownie studded with roasted California walnuts.",
+    "price": "139.00",
+    "original_price": null,
+    "rating": "4.7",
+    "reviews_count": 2980,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Dark_chocolate_walnut_brownie_with_choco_chips.jpg/960px-Dark_chocolate_walnut_brownie_with_choco_chips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 49,
+  "fields": {
+    "restaurant": 10,
+    "name": "Blueberry Cheesecake Slice",
+    "category": "Cakes & Pastries",
+    "description": "Creamy baked Philadelphia-style cheesecake topped with wild blueberry compote.",
+    "price": "249.00",
+    "original_price": "299.00",
+    "rating": "4.8",
+    "reviews_count": 1790,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/02024_1459_Blueberry_cheesecakes.jpg/960px-02024_1459_Blueberry_cheesecakes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 50,
+  "fields": {
+    "restaurant": 10,
+    "name": "Classic Cold Coffee (350ml)",
+    "category": "Beverages",
+    "description": "Rich espresso blended icy-smooth with milk, vanilla & cocoa dusting.",
+    "price": "129.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 2120,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 51,
+  "fields": {
+    "restaurant": 1,
+    "name": "Chicken Kothu Parotta",
+    "category": "Main Course",
+    "description": "Minced flaky parotta sizzled on tawa with spiced chicken salna, egg & curry leaves.",
+    "price": "239.00",
+    "original_price": "279.00",
+    "rating": "4.7",
+    "reviews_count": 2940,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/nmxec11782498644.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 52,
+  "fields": {
+    "restaurant": 1,
+    "name": "Egg Dum Biryani",
+    "category": "Biryani",
+    "description": "Fragrant Thalappakatti rice layered with 2 masala boiled eggs & mint.",
+    "price": "219.00",
+    "original_price": null,
+    "rating": "4.5",
+    "reviews_count": 1650,
+    "is_veg": false,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egg_Biryani_in_a_restaurant.jpg/960px-Egg_Biryani_in_a_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 53,
+  "fields": {
+    "restaurant": 2,
+    "name": "Rava Kesari (Ghee Rich)",
+    "category": "Desserts",
+    "description": "Warm saffron semolina sweet loaded with roasted cashews & raisins.",
+    "price": "85.00",
+    "original_price": null,
+    "rating": "4.7",
+    "reviews_count": 2100,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Rava_Kesari_garnished_with_roasted_dry_fruits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 54,
+  "fields": {
+    "restaurant": 2,
+    "name": "Onion Uthappam",
+    "category": "Tiffin & Dosa",
+    "description": "Thick fluffy fermented dosa pancake topped with caramelized onions & chillies.",
+    "price": "120.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 1780,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 55,
+  "fields": {
+    "restaurant": 3,
+    "name": "Margherita Classic Pizza",
+    "category": "Pizzas",
+    "description": "Hand-stretched crust layered with San Marzano style sauce, mozzarella & basil.",
+    "price": "249.00",
+    "original_price": "299.00",
+    "rating": "4.5",
+    "reviews_count": 1920,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Margherita_Originale.JPG/960px-Margherita_Originale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 56,
+  "fields": {
+    "restaurant": 3,
+    "name": "BBQ Chicken Loaded Pizza",
+    "category": "Pizzas",
+    "description": "Sweet smoky BBQ chicken, caramelised onions & double cheese pull.",
+    "price": "419.00",
+    "original_price": "499.00",
+    "rating": "4.7",
+    "reviews_count": 1640,
+    "is_veg": false,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 57,
+  "fields": {
+    "restaurant": 4,
+    "name": "Popcorn Chicken Regular",
+    "category": "Buckets & Chicken",
+    "description": "Bite-sized crunchy boneless chicken poppers seasoned in signature spices.",
+    "price": "159.00",
+    "original_price": "189.00",
+    "rating": "4.5",
+    "reviews_count": 2940,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/KFC_Popcorn_Chicken_%2812956064765%29.jpg/960px-KFC_Popcorn_Chicken_%2812956064765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 58,
+  "fields": {
+    "restaurant": 4,
+    "name": "Hot Wings (6 pcs)",
+    "category": "Buckets & Chicken",
+    "description": "Crispy fiery bone-in wings marinated overnight for bold punchy heat.",
+    "price": "249.00",
+    "original_price": "299.00",
+    "rating": "4.6",
+    "reviews_count": 2120,
+    "is_veg": false,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Buffalo_Burgers_Buffalo_Chicken_Wings_%2836082467922%29.jpg/960px-Buffalo_Burgers_Buffalo_Chicken_Wings_%2836082467922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 59,
+  "fields": {
+    "restaurant": 5,
+    "name": "Tandoori Roti (2 pcs)",
+    "category": "Breads",
+    "description": "Whole-wheat clay oven rotis brushed lightly with desi ghee.",
+    "price": "69.00",
+    "original_price": null,
+    "rating": "4.5",
+    "reviews_count": 1450,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/tbj1bs1764118062.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 60,
+  "fields": {
+    "restaurant": 5,
+    "name": "Kadai Paneer Gravy",
+    "category": "Curries",
+    "description": "Fresh paneer & crisp capsicum simmered in aromatic crushed coriander gravy.",
+    "price": "259.00",
+    "original_price": "299.00",
+    "rating": "4.6",
+    "reviews_count": 1980,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kadai_paneer_with_garlic_naan.jpg/960px-Kadai_paneer_with_garlic_naan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 61,
+  "fields": {
+    "restaurant": 5,
+    "name": "Gulab Jamun (3 pcs)",
+    "category": "Desserts",
+    "description": "Soft warm khoya dumplings drenched in cardamom-rose sugar syrup.",
+    "price": "99.00",
+    "original_price": null,
+    "rating": "4.8",
+    "reviews_count": 2540,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 62,
+  "fields": {
+    "restaurant": 6,
+    "name": "Gobi Manchurian Dry",
+    "category": "Momos & Starters",
+    "description": "Crispy cauliflower florets tossed in garlicky tangy Indo-Chinese sauce.",
+    "price": "169.00",
+    "original_price": "199.00",
+    "rating": "4.5",
+    "reviews_count": 1740,
+    "is_veg": true,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gobi_65_%28cauliflower_fry%29.jpg/960px-Gobi_65_%28cauliflower_fry%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 63,
+  "fields": {
+    "restaurant": 6,
+    "name": "Veg Schezwan Momos (8 pcs)",
+    "category": "Momos & Starters",
+    "description": "Pan-tossed dumplings glazed in fiery house Schezwan chilli sauce.",
+    "price": "169.00",
+    "original_price": null,
+    "rating": "4.6",
+    "reviews_count": 1890,
+    "is_veg": true,
+    "is_bestseller": false,
+    "image": "menu/wok.jpg",
+    "image_url": ""
+  }
+},
+{
+  "model": "store.menuitem",
+  "pk": 64,
+  "fields": {
+    "restaurant": 6,
+    "name": "Chicken Hakka Noodles",
+    "category": "Noodles & Rice",
+    "description": "Wok-seared noodles loaded with tender chicken strips & crisp bell peppers.",
+    "price": "219.00",
+    "original_price": "259.00",
+    "rating": "4.6",
+    "reviews_count": 2320,
+    "is_veg": false,
+    "is_bestseller": true,
+    "image": "",
+    "image_url": "https://www.themealdb.com/images/media/meals/9ya6o71780262651.jpg"
+  }
+},
+{
+  "model": "store.order",
+  "pk": 1,
+  "fields": {
+    "user": 2,
+    "address": "erode",
+    "subtotal": "35000.00",
+    "delivery_charge": "0.00",
+    "gst_amount": "0.00",
+    "total_price": "35000.00",
+    "payment_method": "Cash on Delivery Only",
+    "status": "Cancelled",
+    "feedback_rating": null,
+    "feedback_comment": "",
+    "cancelled_at": "2026-12-25T08:28:44.701Z",
+    "created_at": "2026-12-24T16:01:42.984Z"
+  }
+},
+{
+  "model": "store.order",
+  "pk": 2,
+  "fields": {
+    "user": 2,
+    "address": "PULIAMPATTI",
+    "subtotal": "35559.00",
+    "delivery_charge": "0.00",
+    "gst_amount": "1777.95",
+    "total_price": "37336.95",
+    "payment_method": "Cash on Delivery Only",
+    "status": "Placed (Cash on Delivery)",
+    "feedback_rating": null,
+    "feedback_comment": "",
+    "cancelled_at": null,
+    "created_at": "2026-12-25T08:24:04.211Z"
+  }
+},
+{
+  "model": "store.order",
+  "pk": 3,
+  "fields": {
+    "user": 2,
+    "address": "Chennai",
+    "subtotal": "7995.00",
+    "delivery_charge": "0.00",
+    "gst_amount": "399.75",
+    "total_price": "8394.75",
+    "payment_method": "Cash on Delivery Only",
+    "status": "Placed (Cash on Delivery)",
+    "feedback_rating": null,
+    "feedback_comment": "",
+    "cancelled_at": null,
+    "created_at": "2026-12-25T10:24:58.206Z"
+  }
+},
+{
+  "model": "store.order",
+  "pk": 4,
+  "fields": {
+    "user": 2,
+    "address": "Chennai",
+    "subtotal": "56990.00",
+    "delivery_charge": "0.00",
+    "gst_amount": "2849.50",
+    "total_price": "59839.50",
+    "payment_method": "Cash on Delivery Only",
+    "status": "Placed (Cash on Delivery)",
+    "feedback_rating": 5,
+    "feedback_comment": "nice website",
+    "cancelled_at": null,
+    "created_at": "2026-12-25T10:25:19.667Z"
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 1,
+  "fields": {
+    "order": 2,
+    "item_type": "menu",
+    "item_id": 1,
+    "name": "Mutton Dum Biryani",
+    "price": "349.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "item_type": "menu",
+    "item_id": 7,
+    "name": "Mini Tiffin Combo",
+    "price": "165.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 2,
+    "item_type": "menu",
+    "item_id": 9,
+    "name": "Kumbakonam Filter Coffee",
+    "price": "45.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 2,
+    "item_type": "product",
+    "item_id": 1,
+    "name": "Vivo v30e",
+    "price": "35000.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 5,
+  "fields": {
+    "order": 1,
+    "item_type": "product",
+    "item_id": 1,
+    "name": "Vivo v30e",
+    "price": "35000.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 6,
+  "fields": {
+    "order": 3,
+    "item_type": "product",
+    "item_id": 39,
+    "name": "Fossil Chronograph Men Watch",
+    "price": "7995.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.orderitem",
+  "pk": 7,
+  "fields": {
+    "order": 4,
+    "item_type": "product",
+    "item_id": 25,
+    "name": "HP Pavilion 15 (i5 13th Gen)",
+    "price": "56990.00",
+    "qty": 1
+  }
+},
+{
+  "model": "store.userprofile",
+  "pk": 1,
+  "fields": {
+    "user": 2,
+    "phone": "9025997317",
+    "theme": "light",
+    "language": "en",
+    "notify_orders": true,
+    "notify_offers": true,
+    "notify_sms": false
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$wntjqIrsRCBd53CiCTjnVu$CNDmNOj2KjPgVDCtAbt/gdA445YMpEDiE/D9byWv+yc=",
+    "last_login": "2026-12-24T15:38:56.850Z",
+    "is_superuser": true,
+    "username": "rosha",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-24T15:33:35.842Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$oIhBocPN7pnsPtbaxtFkWX$jYaoUqAorgVph2CczLR9/XRClNBU37SQTvObu5D5JJQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "roshanroshhh",
+    "first_name": "THOUFFIC ROSHAN",
+    "last_name": "N",
+    "email": "roshanroshhh70@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-24T16:01:19.221Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
