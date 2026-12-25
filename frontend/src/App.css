@@ -1522,6 +1522,7 @@ textarea {
 }
 
 .sw-spot-img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1640,12 +1641,13 @@ textarea {
 
 .sw-rest-media {
   position: relative;
+  width: 100%;
   height: 196px;
-  aspect-ratio: 16 / 10;
   overflow: hidden;
 }
 
 .sw-rest-img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -2150,6 +2152,7 @@ textarea {
 }
 
 .sw-dish-img {
+  display: block;
   width: 138px;
   height: 118px;
   border-radius: 14px;
