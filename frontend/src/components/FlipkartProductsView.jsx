@@ -136,14 +136,13 @@ export default function FlipkartProductsView({
 
   useEffect(() => {
     if (!mobileFiltersOpen) return;
-    const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const onKey = (e) => {
       if (e.key === 'Escape') setMobileFiltersOpen(false);
     };
     window.addEventListener('keydown', onKey);
     return () => {
-      document.body.style.overflow = prevOverflow;
+      document.body.style.overflow = '';
       window.removeEventListener('keydown', onKey);
     };
   }, [mobileFiltersOpen]);

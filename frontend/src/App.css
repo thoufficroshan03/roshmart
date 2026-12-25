@@ -20,8 +20,6 @@
 html {
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
-  overscroll-behavior: none;
-  scrollbar-gutter: stable;
 }
 
 * {
@@ -35,8 +33,6 @@ body {
   background: var(--bg);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-  overscroll-behavior: none;
 }
 
 button,
@@ -378,7 +374,7 @@ textarea {
   display: flex;
   gap: 0.75rem;
   overflow-x: auto;
-  touch-action: pan-y;
+  touch-action: pan-x pan-y;
   background: white;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -650,6 +646,11 @@ textarea {
   grid-template-columns: 268px minmax(0, 1fr);
   gap: 1rem;
   align-items: start;
+}
+
+.fk-main {
+  min-width: 0;
+  width: 100%;
 }
 
 .fk-sidebar {
@@ -1403,7 +1404,7 @@ textarea {
   display: flex;
   gap: 1.15rem;
   overflow-x: auto;
-  touch-action: pan-y;
+  touch-action: pan-x pan-y;
   padding: 0.25rem 0.15rem 0.75rem;
   scrollbar-width: none;
 }
@@ -1488,7 +1489,7 @@ textarea {
   display: flex;
   gap: 1rem;
   overflow-x: auto;
-  touch-action: pan-y;
+  touch-action: pan-x pan-y;
   padding-bottom: 0.5rem;
   scrollbar-width: none;
   scroll-snap-type: x mandatory;
@@ -1553,7 +1554,7 @@ textarea {
   align-items: center;
   gap: 0.55rem;
   overflow-x: auto;
-  touch-action: pan-y;
+  touch-action: pan-x pan-y;
   background: rgba(241, 243, 246, 0.94);
   backdrop-filter: blur(10px);
   padding: 0.75rem 0.2rem;
@@ -3177,7 +3178,7 @@ textarea {
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 1024px) {
   .fk-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .fk-sidebar {
@@ -3189,7 +3190,7 @@ textarea {
   }
 
   .pm-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .fk-perks-row,
@@ -3226,7 +3227,7 @@ textarea {
   }
 
   .auth-wrapper {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .fk-card.list {
@@ -3255,7 +3256,7 @@ textarea {
   .fk-perks-row,
   .footer-trust-strip,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -3609,6 +3610,7 @@ textarea {
 /* ==================== FULL DEDICATED PRODUCT DETAIL PAGE ==================== */
 .pdp-page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   animation: fade-in 220ms var(--ease-out);
 }
@@ -4789,7 +4791,7 @@ textarea {
   .pdp-details-grid,
   .pdp-reviews-layout,
   .profile-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pdp-media-col,
@@ -4802,7 +4804,7 @@ textarea {
 
   .form-row-2,
   .form-row-3 {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pdp-cta-row {
@@ -4819,6 +4821,9 @@ textarea {
 /* ==================== SMOOTH SLIDING HERO CAROUSEL ==================== */
 .fk-carousel-viewport {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   border-radius: 18px;
   overflow: hidden;
   margin-bottom: 1rem;
@@ -5003,7 +5008,7 @@ textarea {
   }
 
   .com-actions {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -5574,10 +5579,6 @@ textarea {
 
 
 /* ==================== GLOBAL SMOOTHNESS & ENHANCED INTRO ==================== */
-html {
-  scroll-behavior: smooth;
-}
-
 .navbar,
 .sw-floating-cart,
 .intro-splash,
@@ -5638,12 +5639,6 @@ html {
 
 .intro-enter-btn:active {
   transform: scale(0.96);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
 }
 
 
@@ -6535,7 +6530,7 @@ html {
   }
 
   .bn-scene-toss {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     text-align: center;
   }
 
@@ -6544,7 +6539,7 @@ html {
   }
 
   .bn-ballet-arena {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .bn-ballet-col {
@@ -6590,7 +6585,7 @@ html {
   }
 
   .bn-ballet-col {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .bn-dish-caption {
@@ -6931,6 +6926,9 @@ html {
 /* ==================== V2 MAISON PETALE 3D STUDIO PRODUCT STAGE ==================== */
 .mp2-stage {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: clamp(500px, 72vh, 660px);
   border-radius: 26px;
   overflow: hidden;
@@ -7340,6 +7338,9 @@ html {
 /* ==================== V2 BAAN 3-SCENE CINEMATIC FOOD STAGE ==================== */
 .bn2-stage {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: clamp(500px, 72vh, 650px);
   border-radius: 26px;
   overflow: hidden;
@@ -8025,7 +8026,7 @@ html {
   }
 
   .bn2-toss {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     text-align: center;
   }
 
@@ -8034,7 +8035,7 @@ html {
   }
 
   .bn2-ballet-stage {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .bn2-notes {
@@ -8082,7 +8083,7 @@ html {
   }
 
   .bn2-notes {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
   }
 
@@ -8136,24 +8137,12 @@ html {
 }
 
 /* ===== Mobile Responsive Fix ===== */
-html,
-body {
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-.app-shell,
-.main-container {
-  max-width: 100%;
-  overflow-x: clip;
-}
-
 @media (max-width: 1024px) {
   .profile-nav {
     flex-direction: row;
     overflow-x: auto;
     scrollbar-width: none;
-    touch-action: pan-y;
+    touch-action: pan-x pan-y;
     gap: 0.35rem;
   }
 
@@ -8192,7 +8181,7 @@ body {
     padding-bottom: 2px;
     gap: 4px;
     scrollbar-width: none;
-    touch-action: pan-y;
+    touch-action: pan-x pan-y;
   }
 
   .nav-links::-webkit-scrollbar {
@@ -8280,7 +8269,7 @@ body {
   /* Safe minmax so food & wishlist grids never overflow 320px phones */
   .sw-grid,
   .wish-dish-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .sw-cuisine-circle {
@@ -8481,7 +8470,7 @@ body {
 
   /* Auth, Orders & Cart Mobile */
   .auth-wrapper {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
     margin: 0.75rem auto;
   }
@@ -8519,7 +8508,7 @@ body {
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
-    touch-action: pan-y;
+    touch-action: pan-x pan-y;
     padding-bottom: 2px;
   }
 
