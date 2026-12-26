@@ -9164,3 +9164,460 @@ textarea {
     padding: 1rem 0.85rem 2rem;
   }
 }
+
+/* ==================== LOCATION PICKER, NEARBY SHOPS & LOGOUT ==================== */
+.nav-location-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0.36rem 0.65rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  max-width: 190px;
+  transition: background-color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.nav-location-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav-location-btn:active {
+  transform: scale(0.97);
+}
+
+.nav-loc-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.08;
+  min-width: 0;
+}
+
+.nav-loc-text em {
+  font-style: normal;
+  font-size: 0.62rem;
+  font-weight: 600;
+  opacity: 0.82;
+}
+
+.nav-loc-text strong {
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 120px;
+}
+
+.nav-logout-btn {
+  background: rgba(239, 68, 68, 0.18);
+  border: 1px solid rgba(254, 202, 202, 0.35);
+  color: #ffe4e6;
+}
+
+.nav-logout-btn:hover {
+  background: rgba(239, 68, 68, 0.32);
+  color: #ffffff;
+}
+
+.profile-logout-btn {
+  border-top: 1px solid var(--border);
+  margin-top: 0.25rem;
+  font-weight: 800;
+}
+
+.rm-loc-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--fk-blue);
+  border-radius: 13px;
+  padding: 0.62rem 0.9rem;
+  margin-bottom: 0.9rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.rm-loc-bar.food {
+  border-left-color: var(--sw-orange);
+}
+
+.rm-loc-bar-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+  padding: 0;
+}
+
+.rm-loc-bar-main > svg {
+  color: var(--fk-blue);
+  flex-shrink: 0;
+}
+
+.rm-loc-bar.food .rm-loc-bar-main > svg {
+  color: var(--sw-orange);
+}
+
+.rm-loc-bar-main > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.rm-loc-bar-main strong {
+  font-size: 0.88rem;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rm-loc-bar-main span {
+  font-size: 0.75rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rm-loc-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: var(--fk-blue);
+  border-radius: 9px;
+  padding: 0.42rem 0.72rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.rm-loc-bar.food .rm-loc-bar-btn {
+  border-color: #fed7aa;
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.sw-nearby-pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: linear-gradient(95deg, #15803d, #16a34a);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 7px;
+  box-shadow: 0 4px 12px rgba(21, 128, 61, 0.32);
+}
+
+.cd-addr-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.cd-gps-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: var(--fk-blue);
+  border-radius: 9px;
+  padding: 0.44rem 0.78rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: fit-content;
+  transition: background-color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.cd-gps-btn:hover:not(:disabled) {
+  background: #dbeafe;
+}
+
+.cd-gps-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.location-modal {
+  position: relative;
+  width: min(520px, 100%);
+  max-height: 88dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #ffffff;
+  color: var(--ink);
+  border-radius: 20px;
+  padding: 1.35rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+  display: grid;
+  gap: 1rem;
+  animation: modal-pop 220ms var(--ease-out);
+}
+
+.loc-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.loc-modal-head h2 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  margin-bottom: 0.15rem;
+}
+
+.loc-modal-head p {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.loc-gps-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  border: 1.5px solid #bfdbfe;
+  background: linear-gradient(95deg, #eff6ff, #f0f9ff);
+  color: #1d4ed8;
+  border-radius: 13px;
+  padding: 0.82rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.loc-gps-btn:hover:not(:disabled) {
+  background: #dbeafe;
+}
+
+.loc-gps-btn:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.loc-gps-btn > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.loc-gps-btn strong {
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.loc-gps-btn span {
+  font-size: 0.75rem;
+  color: #475569;
+}
+
+.loc-error {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 0.55rem 0.78rem;
+}
+
+.loc-search-form {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.loc-search-input {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0 0.75rem;
+  background: #f8fafc;
+  color: var(--muted);
+}
+
+.loc-search-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.9rem;
+  padding: 0.62rem 0;
+}
+
+.loc-section {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.loc-section h4 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.loc-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.loc-chips button {
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.4rem 0.78rem;
+  font-size: 0.79rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.loc-chips button:hover {
+  border-color: var(--fk-blue);
+  color: var(--fk-blue);
+}
+
+.loc-chips button.active {
+  background: var(--fk-blue);
+  border-color: var(--fk-blue);
+  color: #ffffff;
+}
+
+.loc-saved-list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.loc-saved-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--ink);
+  border-radius: 11px;
+  padding: 0.6rem 0.75rem;
+  cursor: pointer;
+}
+
+.loc-saved-row > div {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.loc-saved-row strong {
+  font-size: 0.84rem;
+}
+
+.loc-saved-row span {
+  font-size: 0.74rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.loc-saved-row.active {
+  border-color: var(--fk-blue);
+  background: #eff6ff;
+  color: var(--fk-blue);
+}
+
+.spin-icon {
+  animation: rm-spin 0.9s linear infinite;
+}
+
+@keyframes rm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+:root[data-theme='dark'] .rm-loc-bar,
+:root[data-theme='dark'] .location-modal {
+  background: #111827;
+  border-color: #1e293b;
+  color: #f8fafc;
+}
+
+:root[data-theme='dark'] .rm-loc-bar-main {
+  color: #f8fafc;
+}
+
+:root[data-theme='dark'] .loc-search-input,
+:root[data-theme='dark'] .loc-chips button,
+:root[data-theme='dark'] .loc-saved-row {
+  background: #0f172a;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+:root[data-theme='dark'] .loc-gps-btn,
+:root[data-theme='dark'] .cd-gps-btn,
+:root[data-theme='dark'] .rm-loc-bar-btn {
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(96, 165, 250, 0.35);
+  color: #93c5fd;
+}
+
+:root[data-theme='dark'] .loc-gps-btn span {
+  color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .nav-location-btn {
+    padding: 0.32rem 0.52rem;
+    max-width: 145px;
+  }
+
+  .nav-loc-text em {
+    display: none;
+  }
+
+  .rm-loc-bar {
+    padding: 0.55rem 0.72rem;
+  }
+
+  .rm-loc-bar-main span {
+    display: none;
+  }
+}

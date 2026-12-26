@@ -3,9 +3,10 @@ import axios from 'axios';
 import {
   User, MapPin, Users, Sun, Moon, Globe, Bell, FileText,
   Trash2, Plus, CheckCircle2, LogOut, UserPlus, ShieldCheck,
-  AlertTriangle, Check,
+  AlertTriangle, Check, Navigation, Loader2,
 } from 'lucide-react';
 import { API_URL, extractErrorMessage } from '../utils/format';
+import { detectCurrentLocation } from '../utils/location';
 
 export default function ProfileView({
   token,
@@ -14,6 +15,8 @@ export default function ProfileView({
   onSwitchAccount,
   onAddAccount,
   onRemoveAccount,
+  onLogout,
+  onSelectLocation,
   theme,
   onThemeChange,
   language,
@@ -24,6 +27,26 @@ export default function ProfileView({
   t,
 }) {
   const [section, setSection] = useState('profile');
+  const [locatingAddr, setLocatingAddr] = useState(false);
+
+  const handleDetectAddressLocation = async () => {
+    setLocatingAddr(true);
+    try {
+      const loc = await detectCurrentLocation();
+      setAddrForm((prev) => ({
+        ...prev,
+        address_line: loc.fullAddress || loc.label,
+        city: loc.city || prev.city,
+        pincode: loc.pincode || prev.pincode,
+      }));
+      onSelectLocation?.(loc);
+      onShowMsg(`Filled address from current location (${loc.area || loc.label}).`);
+    } catch (err) {
+      onShowMsg(err.message || 'Could not access current location.', true);
+    } finally {
+      setLocatingAddr(false);
+    }
+  };
   const [profile, setProfile] = useState({
     first_name: '',
     last_name: '',
@@ -181,6 +204,11 @@ export default function ProfileView({
             <button type="button" className={`danger ${section === 'danger' ? 'active' : ''}`} onClick={() => setSection('danger')}>
               <Trash2 size={17} /> {t.deleteAccount}
             </button>
+            {onLogout && (
+              <button type="button" className="danger profile-logout-btn" onClick={onLogout}>
+                <LogOut size={17} /> Log Out
+              </button>
+            )}
           </nav>
         </aside>
 
@@ -265,6 +293,15 @@ export default function ProfileView({
 
               {showAddAddr && (
                 <form className="addr-add-form" onSubmit={handleAddAddress}>
+                  <button
+                    type="button"
+                    className="cd-gps-btn"
+                    disabled={locatingAddr}
+                    onClick={handleDetectAddressLocation}
+                  >
+                    {locatingAddr ? <Loader2 size={14} className="spin-icon" /> : <Navigation size={14} />}
+                    <span>{locatingAddr ? 'Detecting current location…' : 'Use Current Location'}</span>
+                  </button>
                   <div className="form-row-3">
                     <select
                       className="input"

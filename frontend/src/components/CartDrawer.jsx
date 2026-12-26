@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import { X, ShoppingBag, Store, Utensils, ShieldCheck, Banknote, Trash2, MapPin, AlertCircle } from 'lucide-react';
+import { X, ShoppingBag, Store, Utensils, ShieldCheck, Banknote, Trash2, MapPin, AlertCircle, Navigation, Loader2 } from 'lucide-react';
 import { inr, calcBill, FREE_DELIVERY_THRESHOLD } from '../utils/format';
+import { detectCurrentLocation } from '../utils/location';
 
 export default function CartDrawer({
   open,
@@ -12,6 +13,8 @@ export default function CartDrawer({
   onClearCart,
   address,
   onAddressChange,
+  onSelectLocation,
+  onShowMsg,
   savedAddresses = [],
   onPlaceOrder,
   placing,
@@ -20,6 +23,21 @@ export default function CartDrawer({
   t,
 }) {
   const [confirmClear, setConfirmClear] = useState(false);
+  const [locating, setLocating] = useState(false);
+
+  const handleUseCurrentLocation = async () => {
+    setLocating(true);
+    try {
+      const loc = await detectCurrentLocation();
+      onAddressChange(loc.fullAddress || loc.label);
+      onSelectLocation?.(loc);
+      onShowMsg?.(`Location detected: ${loc.area || loc.label}`);
+    } catch (err) {
+      onShowMsg?.(err.message || 'Could not detect current location.', true);
+    } finally {
+      setLocating(false);
+    }
+  };
 
   const handleClose = () => {
     setConfirmClear(false);
@@ -243,6 +261,17 @@ export default function CartDrawer({
                 </div>
               </div>
             )}
+            <div className="cd-addr-actions">
+              <button
+                type="button"
+                className="cd-gps-btn"
+                disabled={locating}
+                onClick={handleUseCurrentLocation}
+              >
+                {locating ? <Loader2 size={14} className="spin-icon" /> : <Navigation size={14} />}
+                <span>{locating ? 'Detecting location…' : 'Use Current Location'}</span>
+              </button>
+            </div>
             <textarea
               className="input"
               rows="2"

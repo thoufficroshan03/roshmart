@@ -2,11 +2,12 @@ import { useState, useMemo, useRef } from 'react';
 import {
   MapPin, Search, Star, Clock, Leaf, Sparkles, Tag, Heart,
   ArrowLeft, ChevronRight, ChevronLeft, SlidersHorizontal, Flame,
-  ShoppingBag, Bike, Check,
+  ShoppingBag, Bike, Check, Navigation,
 } from 'lucide-react';
 import SmartImage from './SmartImage';
 import FoodEditorialStage from './FoodEditorialStage';
 import { inr, formatReviews, getImageSrc } from '../utils/format';
+import { getLocationShortLabel, matchNearbyRestaurant } from '../utils/location';
 
 const STAGGER_DELAYS = [0, 40, 72, 96, 114, 128];
 
@@ -52,6 +53,8 @@ export default function SwiggyRestaurantsView({
   initialRestaurantId = null,
   onSelectRestaurant,
   onClearInitialRestaurant,
+  selectedLocation = null,
+  onOpenLocationPicker,
 }) {
   const [selectedCuisine, setSelectedCuisine] = useState('All');
   const [foodQuery, setFoodQuery] = useState('');
@@ -104,7 +107,10 @@ export default function SwiggyRestaurantsView({
       return true;
     });
 
-    const sorted = [...list];
+    const sorted = [...list].map((r) => ({
+      ...r,
+      _nearby: matchNearbyRestaurant(r.location, selectedLocation),
+    }));
     if (sortBy === 'delivery') {
       sorted.sort((a, b) => Number(a.delivery_time_mins || 30) - Number(b.delivery_time_mins || 30));
     } else if (sortBy === 'rating') {
@@ -113,9 +119,16 @@ export default function SwiggyRestaurantsView({
       sorted.sort((a, b) => Number(a.cost_for_two || 0) - Number(b.cost_for_two || 0));
     } else if (sortBy === 'cost_desc') {
       sorted.sort((a, b) => Number(b.cost_for_two || 0) - Number(a.cost_for_two || 0));
+    } else if (selectedLocation) {
+      sorted.sort((a, b) => b._nearby.score - a._nearby.score || Number(b.rating || 0) - Number(a.rating || 0));
     }
     return sorted;
-  }, [restaurants, selectedCuisine, pureVegOnly, fastDelivery, topRatedOnly, offersOnly, foodQuery, sortBy]);
+  }, [restaurants, selectedCuisine, pureVegOnly, fastDelivery, topRatedOnly, offersOnly, foodQuery, sortBy, selectedLocation]);
+
+  const nearbyCount = useMemo(
+    () => filteredRestaurants.filter((r) => r._nearby?.isNearby).length,
+    [filteredRestaurants]
+  );
 
   const openRestaurant = (r) => {
     setActiveRestaurantId(r.id);
@@ -420,6 +433,30 @@ export default function SwiggyRestaurantsView({
 
   return (
     <div className="sw-page">
+      {/* Delivery Location & Nearby Kitchens Bar */}
+      <div className="rm-loc-bar food">
+        <button type="button" className="rm-loc-bar-main" onClick={onOpenLocationPicker}>
+          <MapPin size={16} />
+          <div>
+            <strong>
+              {selectedLocation
+                ? `Delivering food to ${getLocationShortLabel(selectedLocation)}`
+                : 'Select location to see nearby restaurants'}
+            </strong>
+            <span>
+              {selectedLocation
+                ? nearbyCount > 0
+                  ? `${nearbyCount} nearby ${nearbyCount === 1 ? 'kitchen' : 'kitchens'} matched in ${selectedLocation.city || selectedLocation.area}`
+                  : `Showing top kitchens delivering to ${selectedLocation.label}`
+                : 'Use current GPS location or choose an area'}
+            </span>
+          </div>
+        </button>
+        <button type="button" className="rm-loc-bar-btn" onClick={onOpenLocationPicker}>
+          <Navigation size={14} /> {selectedLocation ? 'Change' : 'Set Location'}
+        </button>
+      </div>
+
       {/* Baan-Inspired 3-Scene Animated Food Editorial Showcase */}
       <FoodEditorialStage
         restaurants={restaurants}
@@ -550,9 +587,11 @@ export default function SwiggyRestaurantsView({
       <section className="sw-section">
         <div className="sw-sec-head">
           <h2>
-            {selectedCuisine === 'All'
-              ? 'Restaurants with online food delivery'
-              : `${selectedCuisine} Restaurants`}
+            {selectedLocation && nearbyCount > 0
+              ? `Nearby shops & kitchens in ${getLocationShortLabel(selectedLocation)}`
+              : selectedCuisine === 'All'
+                ? 'Restaurants with online food delivery'
+                : `${selectedCuisine} Restaurants`}
             <span className="sw-count"> ({filteredRestaurants.length})</span>
           </h2>
         </div>
@@ -619,7 +658,10 @@ export default function SwiggyRestaurantsView({
                     >
                       <Heart size={16} fill={fav ? '#ef4444' : 'rgba(0,0,0,0.35)'} color="white" />
                     </button>
-                    {r.is_pure_veg && (
+                    {r._nearby?.isNearby && (
+                      <span className="sw-nearby-pill"><MapPin size={11} /> {r._nearby.badge}</span>
+                    )}
+                    {r.is_pure_veg && !r._nearby?.isNearby && (
                       <span className="sw-card-veg-pill"><Leaf size={11} /> Pure Veg</span>
                     )}
                     {r.offer_text && <span className="sw-offer-ribbon">{r.offer_text}</span>}

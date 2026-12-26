@@ -3,7 +3,7 @@ import axios from 'axios';
 import {
   ShoppingCart, Store, Utensils, Package, User, Search,
   Heart, CheckCircle2, Truck, Clock, MapPin, ShieldCheck,
-  XCircle, Star, Banknote, ChevronRight, RotateCcw,
+  XCircle, Star, Banknote, ChevronRight, RotateCcw, LogOut, ChevronDown,
 } from 'lucide-react';
 import RoshMartLogo from './components/RoshMartLogo';
 import FlipkartProductsView from './components/FlipkartProductsView';
@@ -17,10 +17,12 @@ import CancelOrderModal from './components/CancelOrderModal';
 import ThankYouOverlay from './components/ThankYouOverlay';
 import IntroSplash from './components/IntroSplash';
 import WelcomeAuthView from './components/WelcomeAuthView';
+import LocationPickerModal from './components/LocationPickerModal';
 import Footer from './components/Footer';
 import {
   API_URL, MAX_ITEM_QTY, inr, loadSavedCart, loadWishlist, loadAccounts, extractErrorMessage,
 } from './utils/format';
+import { loadSavedLocation, saveLocation, getLocationShortLabel } from './utils/location';
 import { useT } from './utils/i18n';
 import './App.css';
 
@@ -220,6 +222,8 @@ export default function App() {
   const [accounts, setAccounts] = useState(loadAccounts);
   const [savedAddresses, setSavedAddresses] = useState([]);
   const [cartDrawerOpen, setCartDrawerOpen] = useState(false);
+  const [locationModalOpen, setLocationModalOpen] = useState(false);
+  const [selectedLocation, setSelectedLocation] = useState(loadSavedLocation);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [thankYouOrder, setThankYouOrder] = useState(null);
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
@@ -339,6 +343,20 @@ export default function App() {
     setMsg({ text, error, show: true });
     toastTimer.current = setTimeout(() => setMsg((m) => ({ ...m, show: false })), 3000);
   }, []);
+
+  const handleSelectLocation = useCallback(
+    (loc) => {
+      setSelectedLocation(loc);
+      saveLocation(loc);
+      if (loc?.fullAddress) {
+        setAddress(loc.fullAddress);
+      }
+      if (loc?.label) {
+        showMsg(`Delivery location set to ${getLocationShortLabel(loc)}.`);
+      }
+    },
+    [showMsg]
+  );
 
   const activateAccount = useCallback((acc) => {
     localStorage.setItem('token', acc.access);
@@ -850,6 +868,20 @@ export default function App() {
             <span>Rosh<em>Mart</em></span>
           </button>
 
+          <button
+            type="button"
+            className="nav-location-btn"
+            onClick={() => setLocationModalOpen(true)}
+            aria-label="Select delivery location"
+          >
+            <MapPin size={15} />
+            <span className="nav-loc-text">
+              <em>Deliver to</em>
+              <strong>{getLocationShortLabel(selectedLocation)}</strong>
+            </span>
+            <ChevronDown size={13} />
+          </button>
+
           {(tab === 'products' || tab === 'product-detail') && (
             <div className="nav-search">
               <Search size={17} />
@@ -923,6 +955,14 @@ export default function App() {
                 >
                   <User size={17} /> <span>{username}</span>
                 </button>
+                <button
+                  type="button"
+                  className="nav-btn nav-logout-btn"
+                  onClick={() => handleLogout(true, username)}
+                  aria-label="Log out"
+                >
+                  <LogOut size={16} /> <span>Logout</span>
+                </button>
               </>
             ) : (
               <button
@@ -983,6 +1023,8 @@ export default function App() {
               onToggleWishlist={toggleWishlist}
               onSelectProduct={openProductPage}
               addedKey={addedKey}
+              selectedLocation={selectedLocation}
+              onOpenLocationPicker={() => setLocationModalOpen(true)}
               t={t}
             />
           )}
@@ -1023,6 +1065,8 @@ export default function App() {
               initialRestaurantId={selectedRestaurantId}
               onSelectRestaurant={(id) => setSelectedRestaurantId(id)}
               onClearInitialRestaurant={() => setSelectedRestaurantId(null)}
+              selectedLocation={selectedLocation}
+              onOpenLocationPicker={() => setLocationModalOpen(true)}
             />
           )}
 
@@ -1068,6 +1112,8 @@ export default function App() {
                 setTab('auth');
               }}
               onRemoveAccount={(u) => handleLogout(true, u)}
+              onLogout={() => handleLogout(true, username)}
+              onSelectLocation={handleSelectLocation}
               theme={theme}
               onThemeChange={setTheme}
               language={language}
@@ -1356,6 +1402,8 @@ export default function App() {
         onClearCart={clearCart}
         address={address}
         onAddressChange={setAddress}
+        onSelectLocation={handleSelectLocation}
+        onShowMsg={showMsg}
         savedAddresses={savedAddresses}
         onPlaceOrder={requestPlaceOrder}
         placing={placing}
@@ -1379,6 +1427,14 @@ export default function App() {
         cancelling={Boolean(cancelTargetOrder && cancellingId === cancelTargetOrder.id)}
         onConfirm={cancelOrder}
         onClose={() => setCancelTargetOrder(null)}
+      />
+
+      <LocationPickerModal
+        open={locationModalOpen}
+        onClose={() => setLocationModalOpen(false)}
+        selectedLocation={selectedLocation}
+        onSelectLocation={handleSelectLocation}
+        savedAddresses={savedAddresses}
       />
 
       <ThankYouOverlay

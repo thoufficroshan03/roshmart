@@ -3,11 +3,12 @@ import {
   Smartphone, Headphones, Shirt, Home, Sparkles, Trophy, Flame,
   LayoutGrid, List, ChevronDown, ChevronLeft, ChevronRight, Star,
   Heart, ShieldCheck, Truck, SlidersHorizontal, X, Tag, Clock,
-  ShoppingCart, Zap, RotateCcw, BookOpen, ShoppingBasket, Package,
+  ShoppingCart, Zap, RotateCcw, BookOpen, ShoppingBasket, Package, MapPin, Navigation,
 } from 'lucide-react';
 import SmartImage from './SmartImage';
 import ProductSpotlightStage from './ProductSpotlightStage';
 import { inr, getDiscountPercent, formatReviews, getImageSrc } from '../utils/format';
+import { getLocationShortLabel } from '../utils/location';
 
 const STAGGER_DELAYS = [0, 35, 64, 86, 102, 116];
 
@@ -102,6 +103,8 @@ export default function FlipkartProductsView({
   onToggleWishlist,
   onSelectProduct,
   addedKey,
+  selectedLocation,
+  onOpenLocationPicker,
   t,
 }) {
   const [category, setCategory] = useState('All');
@@ -395,6 +398,28 @@ export default function FlipkartProductsView({
 
   return (
     <div className="fk-page">
+      {/* Delivery Location Bar */}
+      <div className="rm-loc-bar">
+        <button type="button" className="rm-loc-bar-main" onClick={onOpenLocationPicker}>
+          <MapPin size={16} />
+          <div>
+            <strong>
+              {selectedLocation
+                ? `Delivering to ${getLocationShortLabel(selectedLocation)}`
+                : 'Select your delivery location'}
+            </strong>
+            <span>
+              {selectedLocation
+                ? `${selectedLocation.label} • Nearby shops & fast COD delivery enabled`
+                : 'Choose area or use current GPS location to see nearby stores'}
+            </span>
+          </div>
+        </button>
+        <button type="button" className="rm-loc-bar-btn" onClick={onOpenLocationPicker}>
+          <Navigation size={14} /> {selectedLocation ? 'Change' : 'Set Location'}
+        </button>
+      </div>
+
       {/* Maison Petale-Inspired Editorial Depth Carousel Spotlight */}
       {!loading && products.length > 0 && !query.trim() && (
         <ProductSpotlightStage
