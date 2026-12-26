@@ -11,6 +11,8 @@ export default function WelcomeAuthView({
   onFormChange,
   onSubmit,
   busy,
+  activeUsername = '',
+  onContinueSignedIn,
   onContinueGuest,
   productCount,
   restaurantCount,
@@ -111,6 +113,22 @@ export default function WelcomeAuthView({
 
         {/* Right: Sign In / Create Account Card */}
         <div className="welcome-auth-card">
+          {activeUsername && (
+            <div className="welcome-session-box">
+              <div>
+                <span>Signed in as</span>
+                <strong>@{activeUsername}</strong>
+              </div>
+              <button
+                type="button"
+                className="btn welcome-continue-btn"
+                onClick={onContinueSignedIn}
+              >
+                Continue to Shop <ArrowRight size={15} />
+              </button>
+            </div>
+          )}
+
           <div className="welcome-mode-tabs" role="tablist" aria-label="Authentication mode">
             <button
               type="button"

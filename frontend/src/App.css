@@ -8892,6 +8892,60 @@ textarea {
   gap: 1rem;
 }
 
+.welcome-session-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.72rem 0.85rem;
+  border-radius: 13px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+}
+
+.welcome-session-box > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.welcome-session-box span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.welcome-session-box strong {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--fk-blue);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.welcome-continue-btn {
+  padding: 0.5rem 0.85rem;
+  font-size: 0.8rem;
+  background: var(--fk-blue);
+  white-space: nowrap;
+}
+
+:root[data-theme='dark'] .welcome-session-box {
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+:root[data-theme='dark'] .welcome-session-box span {
+  color: #cbd5e1;
+}
+
+:root[data-theme='dark'] .welcome-session-box strong {
+  color: #93c5fd;
+}
+
 .welcome-mode-tabs {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

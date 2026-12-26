@@ -141,16 +141,35 @@ function saveCatalogCache(products, restaurants) {
   }
 }
 
+function hasEnteredApp() {
+  try {
+    return sessionStorage.getItem('roshmart_welcome_done') === '1';
+  } catch {
+    return false;
+  }
+}
+
+function markEnteredApp() {
+  try {
+    sessionStorage.setItem('roshmart_welcome_done', '1');
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function clearEnteredApp() {
+  try {
+    sessionStorage.removeItem('roshmart_welcome_done');
+  } catch {
+    // ignore storage errors
+  }
+}
+
 function parseHashRoute() {
   const raw = (window.location.hash || '').replace(/^#\/?/, '').trim();
-  const hasToken = Boolean(localStorage.getItem('token'));
-  if (!raw) {
-    return {
-      tab: hasToken ? 'products' : 'welcome',
-      productId: null,
-      restaurantId: null,
-      isRoot: true,
-    };
+  const entered = hasEnteredApp();
+  if (!raw || raw === 'welcome') {
+    return { tab: 'welcome', productId: null, restaurantId: null, isRoot: true };
   }
   const [segment, idStr] = raw.split('/');
   const parsedId = Number(idStr);
@@ -161,15 +180,13 @@ function parseHashRoute() {
   if (segment === 'restaurant' && hasId) {
     return { tab: 'restaurants', productId: null, restaurantId: parsedId, isRoot: false };
   }
-  if (['welcome', 'products', 'restaurants', 'wishlist', 'orders', 'profile', 'auth'].includes(segment)) {
+  if (segment === 'products' && !entered) {
+    return { tab: 'welcome', productId: null, restaurantId: null, isRoot: true };
+  }
+  if (['products', 'restaurants', 'wishlist', 'orders', 'profile', 'auth'].includes(segment)) {
     return { tab: segment, productId: null, restaurantId: null, isRoot: false };
   }
-  return {
-    tab: hasToken ? 'products' : 'welcome',
-    productId: null,
-    restaurantId: null,
-    isRoot: true,
-  };
+  return { tab: 'welcome', productId: null, restaurantId: null, isRoot: true };
 }
 
 function buildHashRoute(tab, productId, restaurantId) {
@@ -350,6 +367,7 @@ export default function App() {
             setUsername('');
             setOrders([]);
             setSavedAddresses([]);
+            clearEnteredApp();
             setTab('welcome');
             if (notify) showMsg('Logged out.');
           }
@@ -649,6 +667,7 @@ export default function App() {
         };
         setAccounts((prev) => [newAcc, ...prev.filter((a) => a.username !== cleanUsername)]);
         activateAccount(newAcc);
+        markEnteredApp();
         setForm((prev) => ({ ...prev, password: '' }));
         setTab('products');
         showMsg(`Logged in as @${cleanUsername}!`);
@@ -933,7 +952,15 @@ export default function App() {
               onFormChange={setForm}
               onSubmit={handleAuth}
               busy={busy}
-              onContinueGuest={() => navigate('products')}
+              activeUsername={token ? username : ''}
+              onContinueSignedIn={() => {
+                markEnteredApp();
+                navigate('products');
+              }}
+              onContinueGuest={() => {
+                markEnteredApp();
+                navigate('products');
+              }}
               productCount={products.length}
               restaurantCount={restaurants.length}
               dishCount={totalDishCount}
