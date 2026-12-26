@@ -126,8 +126,9 @@ def _build_mysql_database():
     options = {'charset': 'utf8mb4'}
     if ssl_ca:
         options['ssl'] = {'ca': ssl_ca}
+        options['ssl_mode'] = 'VERIFY_CA'
     elif use_ssl:
-        options['ssl'] = {'ssl_mode': 'REQUIRED'}
+        options['ssl_mode'] = 'REQUIRED'
 
     config['OPTIONS'] = options
     config['CONN_MAX_AGE'] = int(os.getenv('DB_CONN_MAX_AGE', '60'))
@@ -201,6 +202,7 @@ DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'
 
 # Production security defaults (automatically enabled when DEBUG=False)
 if not DEBUG:
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
     SECURE_HSTS_SECONDS = int(os.getenv('SECURE_HSTS_SECONDS', '31536000'))
     SECURE_HSTS_INCLUDE_SUBDOMAINS = True
     SECURE_HSTS_PRELOAD = True
