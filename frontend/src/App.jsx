@@ -16,6 +16,7 @@ import ConfirmOrderModal from './components/ConfirmOrderModal';
 import CancelOrderModal from './components/CancelOrderModal';
 import ThankYouOverlay from './components/ThankYouOverlay';
 import IntroSplash from './components/IntroSplash';
+import WelcomeAuthView from './components/WelcomeAuthView';
 import Footer from './components/Footer';
 import {
   API_URL, MAX_ITEM_QTY, inr, loadSavedCart, loadWishlist, loadAccounts, extractErrorMessage,
@@ -142,8 +143,14 @@ function saveCatalogCache(products, restaurants) {
 
 function parseHashRoute() {
   const raw = (window.location.hash || '').replace(/^#\/?/, '').trim();
+  const hasToken = Boolean(localStorage.getItem('token'));
   if (!raw) {
-    return { tab: 'products', productId: null, restaurantId: null, isRoot: true };
+    return {
+      tab: hasToken ? 'products' : 'welcome',
+      productId: null,
+      restaurantId: null,
+      isRoot: true,
+    };
   }
   const [segment, idStr] = raw.split('/');
   const parsedId = Number(idStr);
@@ -154,10 +161,15 @@ function parseHashRoute() {
   if (segment === 'restaurant' && hasId) {
     return { tab: 'restaurants', productId: null, restaurantId: parsedId, isRoot: false };
   }
-  if (['products', 'restaurants', 'wishlist', 'orders', 'profile', 'auth'].includes(segment)) {
+  if (['welcome', 'products', 'restaurants', 'wishlist', 'orders', 'profile', 'auth'].includes(segment)) {
     return { tab: segment, productId: null, restaurantId: null, isRoot: false };
   }
-  return { tab: 'products', productId: null, restaurantId: null, isRoot: true };
+  return {
+    tab: hasToken ? 'products' : 'welcome',
+    productId: null,
+    restaurantId: null,
+    isRoot: true,
+  };
 }
 
 function buildHashRoute(tab, productId, restaurantId) {
@@ -168,10 +180,10 @@ function buildHashRoute(tab, productId, restaurantId) {
 
 export default function App() {
   const [showIntro, setShowIntro] = useState(() => {
-    // Show the smooth RoshMart intro when loading/refreshing on the Shop page (root or #/products),
+    // Show the smooth RoshMart intro when opening root, #/welcome, or refreshing on Shop,
     // while keeping every other inner page opening directly with zero flash.
     const route = parseHashRoute();
-    return route.isRoot || route.tab === 'products';
+    return route.isRoot || route.tab === 'welcome' || route.tab === 'products';
   });
   const [tab, setTab] = useState(() => parseHashRoute().tab);
   const [selectedProductId, setSelectedProductId] = useState(() => parseHashRoute().productId);
@@ -217,6 +229,7 @@ export default function App() {
   const pillRef = useRef(null);
 
   const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+  const totalDishCount = restaurants.reduce((sum, r) => sum + (r.menu_items?.length || 0), 0);
   const selectedProduct = products.find((p) => p.id === selectedProductId) || null;
 
   useEffect(() => {
@@ -337,7 +350,7 @@ export default function App() {
             setUsername('');
             setOrders([]);
             setSavedAddresses([]);
-            setTab('products');
+            setTab('welcome');
             if (notify) showMsg('Logged out.');
           }
         } else if (notify) {
@@ -809,8 +822,9 @@ export default function App() {
   };
 
   return (
-    <div className="app-shell">
-      <nav className={`navbar ${tab === 'restaurants' ? 'theme-food' : ''}`}>
+    <div className={`app-shell ${tab === 'welcome' ? 'welcome-mode' : ''}`}>
+      {tab !== 'welcome' && (
+        <nav className={`navbar ${tab === 'restaurants' ? 'theme-food' : ''}`}>
         <div className="navbar-inner">
           <button type="button" className="brand" onClick={() => navigate('products')}>
             <RoshMartLogo size={34} className="brand-logo-svg" />
@@ -903,13 +917,30 @@ export default function App() {
           </div>
         </div>
       </nav>
+      )}
 
-      <main className="main-container">
+      <main className={`main-container ${tab === 'welcome' ? 'welcome-main' : ''}`}>
         <div role="status" className={`toast ${msg.show ? 'show' : ''} ${msg.error ? 'toast-error' : ''}`}>
           {msg.text}
         </div>
 
         <div className="page-transition" key={tab === 'product-detail' ? `pdp-${selectedProductId}` : tab}>
+          {tab === 'welcome' && (
+            <WelcomeAuthView
+              isLogin={isLogin}
+              onToggleMode={(loginMode) => setIsLogin(loginMode)}
+              form={form}
+              onFormChange={setForm}
+              onSubmit={handleAuth}
+              busy={busy}
+              onContinueGuest={() => navigate('products')}
+              productCount={products.length}
+              restaurantCount={restaurants.length}
+              dishCount={totalDishCount}
+              t={t}
+            />
+          )}
+
           {tab === 'products' && (
             <FlipkartProductsView
               products={products}
@@ -1286,7 +1317,7 @@ export default function App() {
         </div>
       </main>
 
-      <Footer onNavigate={navigate} />
+      {tab !== 'welcome' && <Footer onNavigate={navigate} />}
 
       <CartDrawer
         open={cartDrawerOpen}

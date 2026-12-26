@@ -12,6 +12,7 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 
 import os
 from pathlib import Path
+from urllib.parse import parse_qs, unquote, urlparse
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -76,18 +77,34 @@ TEMPLATES = [
 WSGI_APPLICATION = 'config.wsgi.application'
 
 
-# Database
-# Uses SQLite automatically on Render, and MySQL locally
-if os.getenv('RENDER'):
-    DATABASES = {
-        'default': {
-            'ENGINE': 'django.db.backends.sqlite3',
-            'NAME': BASE_DIR / 'db.sqlite3',
+# Database — Strictly MySQL (works both locally and on Render with external MySQL)
+def _build_mysql_database():
+    db_url = os.getenv('DATABASE_URL') or os.getenv('MYSQL_URL')
+    ssl_env = os.getenv('DB_SSL', '').strip().lower() in ('1', 'true', 'yes', 'required')
+    ssl_ca = os.getenv('DB_SSL_CA', '').strip()
+
+    if db_url:
+        parsed = urlparse(db_url)
+        if parsed.scheme not in ('mysql', 'mysql2', 'pymysql'):
+            raise RuntimeError(
+                f'Unsupported DATABASE_URL scheme "{parsed.scheme}". '
+                'This project uses MySQL only (expected mysql://...).'
+            )
+        query = parse_qs(parsed.query)
+        ssl_mode = (query.get('ssl-mode') or query.get('ssl_mode') or [''])[0].upper()
+        ssl_param = (query.get('ssl') or [''])[0].lower()
+        use_ssl = ssl_env or ssl_mode in ('REQUIRED', 'VERIFY_CA', 'VERIFY_IDENTITY') or ssl_param in ('1', 'true', 'yes')
+        config = {
+            'ENGINE': 'django.db.backends.mysql',
+            'NAME': unquote(parsed.path.lstrip('/')),
+            'USER': unquote(parsed.username or ''),
+            'PASSWORD': unquote(parsed.password or ''),
+            'HOST': parsed.hostname or '127.0.0.1',
+            'PORT': str(parsed.port or 3306),
         }
-    }
-else:
-    DATABASES = {
-        'default': {
+    else:
+        use_ssl = ssl_env
+        config = {
             'ENGINE': 'django.db.backends.mysql',
             'NAME': os.getenv('DB_NAME', 'roshmart_db'),
             'USER': os.getenv('DB_USER', 'root'),
@@ -95,7 +112,31 @@ else:
             'HOST': os.getenv('DB_HOST', '127.0.0.1'),
             'PORT': os.getenv('DB_PORT', '3306'),
         }
-    }
+
+    if not config['NAME']:
+        raise RuntimeError('MySQL database name is missing. Set DB_NAME or DATABASE_URL.')
+
+    if os.getenv('RENDER') and config['HOST'] in ('127.0.0.1', 'localhost'):
+        raise RuntimeError(
+            'Render cannot connect to localhost MySQL. Set DATABASE_URL (mysql://...) '
+            'or DB_HOST / DB_PORT / DB_NAME / DB_USER / DB_PASSWORD / DB_SSL=True '
+            'in Render Dashboard -> Environment.'
+        )
+
+    options = {'charset': 'utf8mb4'}
+    if ssl_ca:
+        options['ssl'] = {'ca': ssl_ca}
+    elif use_ssl:
+        options['ssl'] = {'ssl_mode': 'REQUIRED'}
+
+    config['OPTIONS'] = options
+    config['CONN_MAX_AGE'] = int(os.getenv('DB_CONN_MAX_AGE', '60'))
+    return config
+
+
+DATABASES = {
+    'default': _build_mysql_database()
+}
 
 
 # Password validation
