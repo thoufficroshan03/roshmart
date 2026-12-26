@@ -38,9 +38,17 @@ export const getImageSrc = (item) => {
   return `${BASE_URL}${img.startsWith('/') ? '' : '/'}${img}`;
 };
 
-export const loadSavedCart = () => {
+export const getUserStorageKey = (owner, key) => {
+  const safeOwner = (owner || '').trim().toLowerCase() || '__guest__';
+  return `roshmart_u_${safeOwner}_${key}`;
+};
+
+export const loadSavedCart = (owner = '') => {
   try {
-    const parsed = JSON.parse(localStorage.getItem('cart'));
+    const raw =
+      localStorage.getItem(getUserStorageKey(owner, 'cart')) ??
+      (owner ? null : localStorage.getItem('cart'));
+    const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
     return parsed.filter(
       (i) =>
@@ -56,12 +64,38 @@ export const loadSavedCart = () => {
   }
 };
 
-export const loadWishlist = (storageKey = 'wishlist') => {
+export const loadWishlist = (storageKey = 'wishlist', owner = '') => {
   try {
-    const parsed = JSON.parse(localStorage.getItem(storageKey));
+    const raw =
+      localStorage.getItem(getUserStorageKey(owner, storageKey)) ??
+      (owner ? null : localStorage.getItem(storageKey));
+    const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed : [];
   } catch {
     return [];
+  }
+};
+
+export const loadUserLocation = (owner = '') => {
+  try {
+    const raw =
+      localStorage.getItem(getUserStorageKey(owner, 'location')) ??
+      (owner ? null : localStorage.getItem('roshmart_selected_location_v1'));
+    const parsed = JSON.parse(raw);
+    if (parsed && typeof parsed.label === 'string' && parsed.label.trim()) {
+      return parsed;
+    }
+  } catch {
+    // ignore corrupt storage
+  }
+  return null;
+};
+
+export const loadUserAddress = (owner = '') => {
+  try {
+    return localStorage.getItem(getUserStorageKey(owner, 'address')) || '';
+  } catch {
+    return '';
   }
 };
 

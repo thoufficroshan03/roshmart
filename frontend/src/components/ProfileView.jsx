@@ -17,6 +17,7 @@ export default function ProfileView({
   onRemoveAccount,
   onLogout,
   onSelectLocation,
+  onProfileUpdated,
   theme,
   onThemeChange,
   language,
@@ -86,6 +87,7 @@ export default function ProfileView({
       .then(([pRes, aRes]) => {
         if (cancelled) return;
         setProfile((prev) => ({ ...prev, ...pRes.data }));
+        onProfileUpdated?.(pRes.data);
         setAddresses(aRes.data);
         onAddressesChanged?.(aRes.data);
       })
@@ -95,13 +97,14 @@ export default function ProfileView({
     return () => {
       cancelled = true;
     };
-  }, [token, authHeaders, onShowMsg, onAddressesChanged]);
+  }, [token, authHeaders, onShowMsg, onAddressesChanged, onProfileUpdated]);
 
   const saveProfile = async (patch, successText = 'Profile updated!') => {
     setSavingProfile(true);
     try {
       const res = await axios.patch(`${API_URL}/profile/`, patch, authHeaders());
       setProfile((prev) => ({ ...prev, ...res.data }));
+      onProfileUpdated?.(res.data);
       onShowMsg(successText);
     } catch (err) {
       onShowMsg(extractErrorMessage(err.response?.data, 'Could not update profile.'), true);
