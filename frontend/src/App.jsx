@@ -238,6 +238,7 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [foodQuery, setFoodQuery] = useState('');
   const [orderQuery, setOrderQuery] = useState('');
+  const [wishlistQuery, setWishlistQuery] = useState('');
   const [busy, setBusy] = useState(false);
   const [placing, setPlacing] = useState(false);
   const [addedKey, setAddedKey] = useState('');
@@ -934,7 +935,7 @@ export default function App() {
             <ChevronDown size={13} />
           </button>
 
-          {(tab === 'products' || tab === 'product-detail' || tab === 'restaurants' || tab === 'orders') && (
+          {(tab === 'products' || tab === 'product-detail' || tab === 'restaurants' || tab === 'orders' || tab === 'wishlist') && (
             <VoiceSearchBar
               className="nav-search"
               language={language}
@@ -944,21 +945,27 @@ export default function App() {
                   ? foodQuery
                   : tab === 'orders'
                     ? orderQuery
-                    : query
+                    : tab === 'wishlist'
+                      ? wishlistQuery
+                      : query
               }
               ariaLabel={
                 tab === 'restaurants'
                   ? 'Search restaurants or dishes'
                   : tab === 'orders'
                     ? 'Search orders by ID, item, status, or address'
-                    : t.searchProducts
+                    : tab === 'wishlist'
+                      ? 'Search saved products, dishes, or restaurants'
+                      : t.searchProducts
               }
               placeholder={
                 tab === 'restaurants'
                   ? 'Search restaurants, biryani, dosa…'
                   : tab === 'orders'
                     ? 'Search orders by #, item, status…'
-                    : t.searchProducts
+                    : tab === 'wishlist'
+                      ? 'Search saved products, dishes…'
+                      : t.searchProducts
               }
               onChange={(val) => {
                 if (tab === 'restaurants') {
@@ -968,6 +975,8 @@ export default function App() {
                   }
                 } else if (tab === 'orders') {
                   setOrderQuery(val);
+                } else if (tab === 'wishlist') {
+                  setWishlistQuery(val);
                 } else {
                   setQuery(val);
                   if (tab === 'product-detail') setTab('products');
@@ -1177,6 +1186,8 @@ export default function App() {
               }}
               onExploreProducts={() => navigate('products')}
               onExploreFood={() => navigate('restaurants')}
+              searchQuery={wishlistQuery}
+              onSearchQueryChange={setWishlistQuery}
               t={t}
             />
           )}

@@ -21,18 +21,39 @@ export default function WishlistView({
   onOpenRestaurant,
   onExploreProducts,
   onExploreFood,
+  searchQuery = '',
+  onSearchQueryChange,
   t,
 }) {
   const [view, setView] = useState('all'); // 'all' | 'products' | 'food'
+  const q = searchQuery.trim().toLowerCase();
 
   const wishedProducts = useMemo(
-    () => products.filter((p) => wishlist.includes(p.id)),
-    [products, wishlist]
+    () =>
+      products
+        .filter((p) => wishlist.includes(p.id))
+        .filter((p) =>
+          q
+            ? `${p.name} ${p.brand || ''} ${p.category || ''} ${p.description || ''}`
+                .toLowerCase()
+                .includes(q)
+            : true
+        ),
+    [products, wishlist, q]
   );
 
   const wishedRestaurants = useMemo(
-    () => restaurants.filter((r) => favoriteRestaurants.includes(r.id)),
-    [restaurants, favoriteRestaurants]
+    () =>
+      restaurants
+        .filter((r) => favoriteRestaurants.includes(r.id))
+        .filter((r) =>
+          q
+            ? `${r.name} ${r.cuisine || ''} ${r.location || ''}`
+                .toLowerCase()
+                .includes(q)
+            : true
+        ),
+    [restaurants, favoriteRestaurants, q]
   );
 
   const wishedDishes = useMemo(() => {
@@ -40,13 +61,21 @@ export default function WishlistView({
     for (const r of restaurants) {
       for (const m of r.menu_items || []) {
         if (favoriteDishes.includes(m.id)) {
-          out.push({ dish: m, restaurant: r });
+          if (
+            !q ||
+            `${m.name} ${m.category || ''} ${m.description || ''} ${r.name || ''}`
+              .toLowerCase()
+              .includes(q)
+          ) {
+            out.push({ dish: m, restaurant: r });
+          }
         }
       }
     }
     return out;
-  }, [restaurants, favoriteDishes]);
+  }, [restaurants, favoriteDishes, q]);
 
+  const rawTotal = wishlist.length + favoriteDishes.length + favoriteRestaurants.length;
   const foodTotal = wishedDishes.length + wishedRestaurants.length;
   const grandTotal = wishedProducts.length + foodTotal;
 
@@ -78,11 +107,27 @@ export default function WishlistView({
       {grandTotal === 0 ? (
         <div className="empty-state">
           <Heart size={48} color="#cbd5e1" />
-          <h3>Your wishlist is empty</h3>
-          <p>Tap the heart icon on any product, food dish, or restaurant to save it here.</p>
+          <h3>{rawTotal > 0 && q ? 'No saved items match your search' : 'Your wishlist is empty'}</h3>
+          <p>
+            {rawTotal > 0 && q
+              ? `No saved products, dishes, or restaurants matched “${searchQuery.trim()}”.`
+              : 'Tap the heart icon on any product, food dish, or restaurant to save it here.'}
+          </p>
           <div className="empty-actions">
-            <button type="button" className="btn" onClick={onExploreProducts}>{t.shop}</button>
-            <button type="button" className="btn sw-btn-primary" onClick={onExploreFood}>{t.food}</button>
+            {rawTotal > 0 && q ? (
+              <button
+                type="button"
+                className="btn btn-outline"
+                onClick={() => onSearchQueryChange?.('')}
+              >
+                Clear Search
+              </button>
+            ) : (
+              <>
+                <button type="button" className="btn" onClick={onExploreProducts}>{t.shop}</button>
+                <button type="button" className="btn sw-btn-primary" onClick={onExploreFood}>{t.food}</button>
+              </>
+            )}
           </div>
         </div>
       ) : (
