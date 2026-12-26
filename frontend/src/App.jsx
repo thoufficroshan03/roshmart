@@ -1,7 +1,7 @@
 import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
 import axios from 'axios';
 import {
-  ShoppingCart, Store, Utensils, Package, User, Search,
+  ShoppingCart, Store, Utensils, Package, User,
   Heart, CheckCircle2, Truck, Clock, MapPin, ShieldCheck,
   XCircle, Star, Banknote, ChevronRight, RotateCcw, LogOut, ChevronDown,
 } from 'lucide-react';
@@ -18,11 +18,13 @@ import ThankYouOverlay from './components/ThankYouOverlay';
 import IntroSplash from './components/IntroSplash';
 import WelcomeAuthView from './components/WelcomeAuthView';
 import LocationPickerModal from './components/LocationPickerModal';
+import VoiceSearchBar from './components/VoiceSearchBar';
 import Footer from './components/Footer';
 import {
-  API_URL, MAX_ITEM_QTY, inr, loadSavedCart, loadWishlist, loadAccounts, extractErrorMessage,
+  API_URL, MAX_ITEM_QTY, inr, loadSavedCart, loadWishlist, loadAccounts,
+  extractErrorMessage, getUserStorageKey, loadUserLocation, loadUserAddress,
 } from './utils/format';
-import { loadSavedLocation, saveLocation, getLocationShortLabel } from './utils/location';
+import { getLocationShortLabel } from './utils/location';
 import { useT } from './utils/i18n';
 import './App.css';
 
@@ -215,15 +217,18 @@ export default function App() {
   const [ordersError, setOrdersError] = useState(false);
   const [cancellingId, setCancellingId] = useState(null);
   const [cancelTargetOrder, setCancelTargetOrder] = useState(null);
-  const [cart, setCart] = useState(loadSavedCart);
-  const [wishlist, setWishlist] = useState(() => loadWishlist('wishlist'));
-  const [favoriteRestaurants, setFavoriteRestaurants] = useState(() => loadWishlist('favRestaurants'));
-  const [favoriteDishes, setFavoriteDishes] = useState(() => loadWishlist('favDishes'));
+  const initialOwner = localStorage.getItem('token') ? (localStorage.getItem('username') || '') : '';
+  const [storageOwner, setStorageOwner] = useState(initialOwner);
+  const [userProfile, setUserProfile] = useState(null);
+  const [cart, setCart] = useState(() => loadSavedCart(initialOwner));
+  const [wishlist, setWishlist] = useState(() => loadWishlist('wishlist', initialOwner));
+  const [favoriteRestaurants, setFavoriteRestaurants] = useState(() => loadWishlist('favRestaurants', initialOwner));
+  const [favoriteDishes, setFavoriteDishes] = useState(() => loadWishlist('favDishes', initialOwner));
   const [accounts, setAccounts] = useState(loadAccounts);
   const [savedAddresses, setSavedAddresses] = useState([]);
   const [cartDrawerOpen, setCartDrawerOpen] = useState(false);
   const [locationModalOpen, setLocationModalOpen] = useState(false);
-  const [selectedLocation, setSelectedLocation] = useState(loadSavedLocation);
+  const [selectedLocation, setSelectedLocation] = useState(() => loadUserLocation(initialOwner));
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [thankYouOrder, setThankYouOrder] = useState(null);
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
@@ -231,6 +236,8 @@ export default function App() {
   const [loading, setLoading] = useState(() => !loadCatalogCache());
   const [loadError, setLoadError] = useState(false);
   const [query, setQuery] = useState('');
+  const [foodQuery, setFoodQuery] = useState('');
+  const [orderQuery, setOrderQuery] = useState('');
   const [busy, setBusy] = useState(false);
   const [placing, setPlacing] = useState(false);
   const [addedKey, setAddedKey] = useState('');
@@ -240,7 +247,7 @@ export default function App() {
   const [msg, setMsg] = useState({ text: '', error: false, show: false });
   const [isLogin, setIsLogin] = useState(true);
   const [form, setForm] = useState({ username: '', email: '', password: '' });
-  const [address, setAddress] = useState('');
+  const [address, setAddress] = useState(() => loadUserAddress(initialOwner));
 
   const t = useT(language);
   const toastTimer = useRef();
@@ -295,20 +302,33 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    localStorage.setItem('cart', JSON.stringify(cart));
-  }, [cart]);
+    localStorage.setItem(getUserStorageKey(storageOwner, 'cart'), JSON.stringify(cart));
+  }, [cart, storageOwner]);
 
   useEffect(() => {
-    localStorage.setItem('wishlist', JSON.stringify(wishlist));
-  }, [wishlist]);
+    localStorage.setItem(getUserStorageKey(storageOwner, 'wishlist'), JSON.stringify(wishlist));
+  }, [wishlist, storageOwner]);
 
   useEffect(() => {
-    localStorage.setItem('favRestaurants', JSON.stringify(favoriteRestaurants));
-  }, [favoriteRestaurants]);
+    localStorage.setItem(getUserStorageKey(storageOwner, 'favRestaurants'), JSON.stringify(favoriteRestaurants));
+  }, [favoriteRestaurants, storageOwner]);
 
   useEffect(() => {
-    localStorage.setItem('favDishes', JSON.stringify(favoriteDishes));
-  }, [favoriteDishes]);
+    localStorage.setItem(getUserStorageKey(storageOwner, 'favDishes'), JSON.stringify(favoriteDishes));
+  }, [favoriteDishes, storageOwner]);
+
+  useEffect(() => {
+    const locKey = getUserStorageKey(storageOwner, 'location');
+    if (selectedLocation?.label) {
+      localStorage.setItem(locKey, JSON.stringify(selectedLocation));
+    } else {
+      localStorage.removeItem(locKey);
+    }
+  }, [selectedLocation, storageOwner]);
+
+  useEffect(() => {
+    localStorage.setItem(getUserStorageKey(storageOwner, 'address'), address);
+  }, [address, storageOwner]);
 
   // Keep URL hash synced immediately via replaceState/hash so refresh ALWAYS opens the exact same page.
   useEffect(() => {
@@ -347,7 +367,6 @@ export default function App() {
   const handleSelectLocation = useCallback(
     (loc) => {
       setSelectedLocation(loc);
-      saveLocation(loc);
       if (loc?.fullAddress) {
         setAddress(loc.fullAddress);
       }
@@ -358,16 +377,28 @@ export default function App() {
     [showMsg]
   );
 
+  const loadOwnerState = useCallback((owner) => {
+    setStorageOwner(owner);
+    setCart(loadSavedCart(owner));
+    setWishlist(loadWishlist('wishlist', owner));
+    setFavoriteRestaurants(loadWishlist('favRestaurants', owner));
+    setFavoriteDishes(loadWishlist('favDishes', owner));
+    setSelectedLocation(loadUserLocation(owner));
+    setAddress(loadUserAddress(owner));
+  }, []);
+
   const activateAccount = useCallback((acc) => {
     localStorage.setItem('token', acc.access);
     localStorage.setItem('refresh', acc.refresh || '');
     localStorage.setItem('username', acc.username);
     setToken(acc.access);
     setUsername(acc.username);
+    setUserProfile(null);
     setOrders([]);
     setOrdersError(false);
     setSavedAddresses([]);
-  }, []);
+    loadOwnerState(acc.username);
+  }, [loadOwnerState]);
 
   const handleLogout = useCallback(
     (notify = true, targetUser = username) => {
@@ -383,11 +414,13 @@ export default function App() {
             localStorage.removeItem('username');
             setToken('');
             setUsername('');
+            setUserProfile(null);
             setOrders([]);
             setSavedAddresses([]);
+            loadOwnerState('');
             clearEnteredApp();
             setTab('welcome');
-            if (notify) showMsg('Logged out.');
+            if (notify) showMsg('Logged out. Your details remain saved for next sign in.');
           }
         } else if (notify) {
           showMsg(`Removed account ${targetUser}.`);
@@ -395,7 +428,7 @@ export default function App() {
         return remaining;
       });
     },
-    [username, activateAccount, showMsg]
+    [username, activateAccount, loadOwnerState, showMsg]
   );
 
   const switchAccount = useCallback(
@@ -516,15 +549,34 @@ export default function App() {
     ])
       .then(([pRes, aRes]) => {
         if (cancelled) return;
+        setUserProfile(pRes.data);
         if (pRes.data.theme) setTheme(pRes.data.theme);
         if (pRes.data.language) setLanguage(pRes.data.language);
+        if (pRes.data.email || pRes.data.first_name) {
+          setAccounts((prev) =>
+            prev.map((a) =>
+              a.username === pRes.data.username
+                ? { ...a, email: pRes.data.email || a.email || '' }
+                : a
+            )
+          );
+        }
         setSavedAddresses(aRes.data);
-        const def = aRes.data.find((a) => a.is_default);
+        const def = aRes.data.find((a) => a.is_default) || aRes.data[0];
         if (def) {
-          setAddress((prev) =>
-            prev.trim()
+          const formatted = `${def.address_line}${def.city ? `, ${def.city}` : ''}${def.pincode ? ` - ${def.pincode}` : ''}`;
+          setAddress((prev) => (prev.trim() ? prev : formatted));
+          setSelectedLocation((prev) =>
+            prev?.label
               ? prev
-              : `${def.address_line}${def.city ? `, ${def.city}` : ''}${def.pincode ? ` - ${def.pincode}` : ''}`
+              : {
+                label: def.city || def.label,
+                area: def.address_line.split(',')[0].trim() || def.label,
+                city: def.city || '',
+                pincode: def.pincode || '',
+                fullAddress: formatted,
+                isCurrent: false,
+              }
           );
         }
       })
@@ -882,21 +934,46 @@ export default function App() {
             <ChevronDown size={13} />
           </button>
 
-          {(tab === 'products' || tab === 'product-detail') && (
-            <div className="nav-search">
-              <Search size={17} />
-              <input
-                type="search"
-                enterKeyHint="search"
-                aria-label={t.searchProducts}
-                placeholder={t.searchProducts}
-                value={query}
-                onChange={(e) => {
-                  setQuery(e.target.value);
+          {(tab === 'products' || tab === 'product-detail' || tab === 'restaurants' || tab === 'orders') && (
+            <VoiceSearchBar
+              className="nav-search"
+              language={language}
+              onNotify={showMsg}
+              value={
+                tab === 'restaurants'
+                  ? foodQuery
+                  : tab === 'orders'
+                    ? orderQuery
+                    : query
+              }
+              ariaLabel={
+                tab === 'restaurants'
+                  ? 'Search restaurants or dishes'
+                  : tab === 'orders'
+                    ? 'Search orders by ID, item, status, or address'
+                    : t.searchProducts
+              }
+              placeholder={
+                tab === 'restaurants'
+                  ? 'Search restaurants, biryani, dosa…'
+                  : tab === 'orders'
+                    ? 'Search orders by #, item, status…'
+                    : t.searchProducts
+              }
+              onChange={(val) => {
+                if (tab === 'restaurants') {
+                  setFoodQuery(val);
+                  if (selectedRestaurantId && val.trim()) {
+                    setSelectedRestaurantId(null);
+                  }
+                } else if (tab === 'orders') {
+                  setOrderQuery(val);
+                } else {
+                  setQuery(val);
                   if (tab === 'product-detail') setTab('products');
-                }}
-              />
-            </div>
+                }
+              }}
+            />
           )}
 
           <div className="nav-links" ref={navRef}>
@@ -953,7 +1030,7 @@ export default function App() {
                   className={`nav-btn ${tab === 'profile' ? 'active' : ''}`}
                   onClick={() => navigate('profile')}
                 >
-                  <User size={17} /> <span>{username}</span>
+                  <User size={17} /> <span>{userProfile?.first_name || username}</span>
                 </button>
                 <button
                   type="button"
@@ -1067,6 +1144,10 @@ export default function App() {
               onClearInitialRestaurant={() => setSelectedRestaurantId(null)}
               selectedLocation={selectedLocation}
               onOpenLocationPicker={() => setLocationModalOpen(true)}
+              foodQuery={foodQuery}
+              onFoodQueryChange={setFoodQuery}
+              language={language}
+              onShowMsg={showMsg}
             />
           )}
 
@@ -1114,6 +1195,7 @@ export default function App() {
               onRemoveAccount={(u) => handleLogout(true, u)}
               onLogout={() => handleLogout(true, username)}
               onSelectLocation={handleSelectLocation}
+              onProfileUpdated={setUserProfile}
               theme={theme}
               onThemeChange={setTheme}
               language={language}
@@ -1206,8 +1288,9 @@ export default function App() {
                   </div>
                 </div>
               ) : (
-                <div className="orders-list">
-                  {orders
+                (() => {
+                  const q = orderQuery.trim().toLowerCase();
+                  const filteredOrders = orders
                     .filter((o) =>
                       orderFilter === 'all'
                         ? true
@@ -1215,6 +1298,44 @@ export default function App() {
                           ? o.status === 'Cancelled'
                           : o.status !== 'Cancelled'
                     )
+                    .filter((o) => {
+                      if (!q) return true;
+                      const hay = [
+                        `#${o.id}`,
+                        String(o.id),
+                        o.status || '',
+                        o.address || '',
+                        o.payment_method || '',
+                        ...(o.items || []).map((i) => `${i.name} ${i.item_type || ''}`),
+                      ]
+                        .join(' ')
+                        .toLowerCase();
+                      return hay.includes(q);
+                    });
+
+                  if (filteredOrders.length === 0) {
+                    return (
+                      <div className="empty-state">
+                        <Package size={40} />
+                        <h3>No matching orders found</h3>
+                        <p>Try searching a different order ID, product/food name, status, or address.</p>
+                        <button
+                          type="button"
+                          className="btn btn-outline"
+                          onClick={() => {
+                            setOrderQuery('');
+                            setOrderFilter('all');
+                          }}
+                        >
+                          Clear Search &amp; Filters
+                        </button>
+                      </div>
+                    );
+                  }
+
+                  return (
+                <div className="orders-list">
+                  {filteredOrders
                     .map((o) => {
                       const isCancelled = o.status === 'Cancelled';
                       return (
@@ -1319,6 +1440,8 @@ export default function App() {
                       );
                     })}
                 </div>
+                  );
+                })()
               )}
             </section>
           )}

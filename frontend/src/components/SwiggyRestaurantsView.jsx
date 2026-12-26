@@ -1,11 +1,12 @@
 import { useState, useMemo, useRef } from 'react';
 import {
-  MapPin, Search, Star, Clock, Leaf, Sparkles, Tag, Heart,
+  MapPin, Star, Clock, Leaf, Sparkles, Tag, Heart,
   ArrowLeft, ChevronRight, ChevronLeft, SlidersHorizontal, Flame,
   ShoppingBag, Bike, Check, Navigation,
 } from 'lucide-react';
 import SmartImage from './SmartImage';
 import FoodEditorialStage from './FoodEditorialStage';
+import VoiceSearchBar from './VoiceSearchBar';
 import { inr, formatReviews, getImageSrc } from '../utils/format';
 import { getLocationShortLabel, matchNearbyRestaurant } from '../utils/location';
 
@@ -55,9 +56,15 @@ export default function SwiggyRestaurantsView({
   onClearInitialRestaurant,
   selectedLocation = null,
   onOpenLocationPicker,
+  foodQuery: controlledFoodQuery,
+  onFoodQueryChange,
+  language = 'en',
+  onShowMsg,
 }) {
   const [selectedCuisine, setSelectedCuisine] = useState('All');
-  const [foodQuery, setFoodQuery] = useState('');
+  const [localFoodQuery, setLocalFoodQuery] = useState('');
+  const foodQuery = controlledFoodQuery !== undefined ? controlledFoodQuery : localFoodQuery;
+  const setFoodQuery = onFoodQueryChange || setLocalFoodQuery;
   const [pureVegOnly, setPureVegOnly] = useState(false);
   const [fastDelivery, setFastDelivery] = useState(false);
   const [topRatedOnly, setTopRatedOnly] = useState(false);
@@ -271,15 +278,15 @@ export default function SwiggyRestaurantsView({
 
         {/* Sticky Menu Controls */}
         <div className="sw-menu-controls">
-          <div className="sw-menu-search">
-            <Search size={16} />
-            <input
-              type="search"
-              placeholder={`Search in ${r.name}...`}
-              value={menuQuery}
-              onChange={(e) => setMenuQuery(e.target.value)}
-            />
-          </div>
+          <VoiceSearchBar
+            className="sw-menu-search"
+            placeholder={`Search in ${r.name}...`}
+            ariaLabel={`Search dishes in ${r.name}`}
+            value={menuQuery}
+            onChange={setMenuQuery}
+            language={language}
+            onNotify={onShowMsg}
+          />
           <div className="sw-menu-toggles">
             <button
               type="button"
@@ -610,7 +617,7 @@ export default function SwiggyRestaurantsView({
         ) : filteredRestaurants.length === 0 ? (
           <div className="empty-state">
             <h3>No restaurants match your filters</h3>
-            <p>Try resetting filters to explore all delicious kitchens.</p>
+            <p>Try resetting filters or clearing your search to explore all kitchens.</p>
             <button
               type="button"
               className="btn sw-btn-primary"

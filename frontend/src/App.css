@@ -9621,3 +9621,110 @@ textarea {
     display: none;
   }
 }
+
+/* ==================== VOICE SEARCH BAR & MIC FEEDBACK ==================== */
+.nav-search,
+.sw-menu-search {
+  min-width: 0;
+  transition: box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.nav-search.is-listening,
+.sw-menu-search.is-listening {
+  box-shadow: 0 0 0 2.5px rgba(239, 68, 68, 0.55), 0 6px 18px rgba(239, 68, 68, 0.18);
+}
+
+.vsb-search-icon {
+  flex-shrink: 0;
+  color: #64748b;
+}
+
+.nav-search input,
+.sw-menu-search input {
+  min-width: 0;
+  flex: 1;
+}
+
+.vsb-clear-btn,
+.vsb-mic-btn {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.vsb-clear-btn:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.vsb-mic-btn {
+  background: #eff6ff;
+  color: var(--fk-blue);
+}
+
+.vsb-mic-btn:hover {
+  background: #dbeafe;
+}
+
+.vsb-mic-btn:active,
+.vsb-clear-btn:active {
+  transform: scale(0.92);
+}
+
+.vsb-mic-btn.active {
+  background: #ef4444;
+  color: #ffffff;
+  animation: vsb-pulse 1.15s ease-in-out infinite;
+}
+
+@keyframes vsb-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.45);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 0 7px rgba(239, 68, 68, 0);
+  }
+}
+
+:root[data-theme='dark'] .sw-menu-search .vsb-mic-btn {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+:root[data-theme='dark'] .vsb-clear-btn:hover {
+  background: rgba(148, 163, 184, 0.2);
+  color: #f8fafc;
+}
+
+/* Mobile-native polish: prevent iOS zoom on focused inputs & smooth search layout */
+@media (max-width: 768px) {
+  .nav-search {
+    padding: 0.36rem 0.5rem 0.36rem 0.78rem;
+  }
+
+  .nav-search input,
+  .sw-menu-search input {
+    font-size: 16px;
+  }
+
+  .nav-logout-btn span {
+    display: inline;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vsb-mic-btn.active,
+  .spin-icon {
+    animation: none;
+  }
+}
